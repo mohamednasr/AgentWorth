@@ -1,0 +1,5506 @@
+{
+  "simulated": true,
+  "seed": 20261212,
+  "cases": [
+    {
+      "caseNumber": 1,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 115,
+          "retained": 99,
+          "attempts": 426,
+          "successes": 386
+        },
+        {
+          "active": 110,
+          "retained": 89,
+          "attempts": 374,
+          "successes": 344
+        },
+        {
+          "active": 115,
+          "retained": 90,
+          "attempts": 386,
+          "successes": 359
+        },
+        {
+          "active": 121,
+          "retained": 98,
+          "attempts": 443,
+          "successes": 406
+        },
+        {
+          "active": 126,
+          "retained": 103,
+          "attempts": 480,
+          "successes": 453
+        },
+        {
+          "active": 138,
+          "retained": 111,
+          "attempts": 552,
+          "successes": 519
+        },
+        {
+          "active": 147,
+          "retained": 121,
+          "attempts": 562,
+          "successes": 528
+        },
+        {
+          "active": 143,
+          "retained": 128,
+          "attempts": 536,
+          "successes": 506
+        }
+      ]
+    },
+    {
+      "caseNumber": 2,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 187,
+          "retained": 185,
+          "attempts": 533,
+          "successes": 472
+        },
+        {
+          "active": 174,
+          "retained": 169,
+          "attempts": 496,
+          "successes": 430
+        },
+        {
+          "active": 170,
+          "retained": 163,
+          "attempts": 427,
+          "successes": 367
+        },
+        {
+          "active": 164,
+          "retained": 153,
+          "attempts": 413,
+          "successes": 334
+        },
+        {
+          "active": 157,
+          "retained": 146,
+          "attempts": 392,
+          "successes": 333
+        },
+        {
+          "active": 140,
+          "retained": 138,
+          "attempts": 323,
+          "successes": 273
+        },
+        {
+          "active": 134,
+          "retained": 119,
+          "attempts": 356,
+          "successes": 311
+        },
+        {
+          "active": 117,
+          "retained": 107,
+          "attempts": 269,
+          "successes": 242
+        }
+      ]
+    },
+    {
+      "caseNumber": 3,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 116,
+          "retained": 94,
+          "attempts": 514,
+          "successes": 461
+        },
+        {
+          "active": 116,
+          "retained": 100,
+          "attempts": 447,
+          "successes": 406
+        },
+        {
+          "active": 116,
+          "retained": 95,
+          "attempts": 455,
+          "successes": 394
+        },
+        {
+          "active": 108,
+          "retained": 94,
+          "attempts": 417,
+          "successes": 368
+        },
+        {
+          "active": 106,
+          "retained": 83,
+          "attempts": 377,
+          "successes": 338
+        },
+        {
+          "active": 95,
+          "retained": 82,
+          "attempts": 351,
+          "successes": 317
+        },
+        {
+          "active": 107,
+          "retained": 84,
+          "attempts": 431,
+          "successes": 395
+        },
+        {
+          "active": 113,
+          "retained": 90,
+          "attempts": 481,
+          "successes": 423
+        }
+      ]
+    },
+    {
+      "caseNumber": 4,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 99,
+          "retained": 83,
+          "attempts": 247,
+          "successes": 240
+        },
+        {
+          "active": 95,
+          "retained": 85,
+          "attempts": 217,
+          "successes": 202
+        },
+        {
+          "active": 100,
+          "retained": 77,
+          "attempts": 262,
+          "successes": 254
+        },
+        {
+          "active": 102,
+          "retained": 82,
+          "attempts": 233,
+          "successes": 223
+        },
+        {
+          "active": 86,
+          "retained": 76,
+          "attempts": 207,
+          "successes": 197
+        },
+        {
+          "active": 94,
+          "retained": 70,
+          "attempts": 317,
+          "successes": 309
+        },
+        {
+          "active": 103,
+          "retained": 85,
+          "attempts": 295,
+          "successes": 294
+        },
+        {
+          "active": 108,
+          "retained": 88,
+          "attempts": 291,
+          "successes": 288
+        }
+      ]
+    },
+    {
+      "caseNumber": 5,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 98,
+          "retained": 82,
+          "attempts": 250,
+          "successes": 238
+        },
+        {
+          "active": 93,
+          "retained": 72,
+          "attempts": 224,
+          "successes": 211
+        },
+        {
+          "active": 87,
+          "retained": 74,
+          "attempts": 180,
+          "successes": 171
+        },
+        {
+          "active": 88,
+          "retained": 68,
+          "attempts": 196,
+          "successes": 185
+        },
+        {
+          "active": 76,
+          "retained": 60,
+          "attempts": 146,
+          "successes": 142
+        },
+        {
+          "active": 63,
+          "retained": 44,
+          "attempts": 101,
+          "successes": 95
+        },
+        {
+          "active": 64,
+          "retained": 45,
+          "attempts": 119,
+          "successes": 113
+        },
+        {
+          "active": 57,
+          "retained": 50,
+          "attempts": 115,
+          "successes": 108
+        }
+      ]
+    },
+    {
+      "caseNumber": 6,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 178,
+          "retained": 171,
+          "attempts": 694,
+          "successes": 618
+        },
+        {
+          "active": 164,
+          "retained": 156,
+          "attempts": 723,
+          "successes": 641
+        },
+        {
+          "active": 146,
+          "retained": 136,
+          "attempts": 596,
+          "successes": 533
+        },
+        {
+          "active": 154,
+          "retained": 137,
+          "attempts": 564,
+          "successes": 516
+        },
+        {
+          "active": 151,
+          "retained": 142,
+          "attempts": 641,
+          "successes": 574
+        },
+        {
+          "active": 154,
+          "retained": 137,
+          "attempts": 631,
+          "successes": 580
+        },
+        {
+          "active": 159,
+          "retained": 145,
+          "attempts": 603,
+          "successes": 540
+        },
+        {
+          "active": 151,
+          "retained": 142,
+          "attempts": 608,
+          "successes": 537
+        }
+      ]
+    },
+    {
+      "caseNumber": 7,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 136,
+          "retained": 126,
+          "attempts": 317,
+          "successes": 288
+        },
+        {
+          "active": 134,
+          "retained": 114,
+          "attempts": 340,
+          "successes": 307
+        },
+        {
+          "active": 132,
+          "retained": 115,
+          "attempts": 374,
+          "successes": 332
+        },
+        {
+          "active": 135,
+          "retained": 116,
+          "attempts": 460,
+          "successes": 427
+        },
+        {
+          "active": 152,
+          "retained": 126,
+          "attempts": 404,
+          "successes": 370
+        },
+        {
+          "active": 165,
+          "retained": 146,
+          "attempts": 596,
+          "successes": 567
+        },
+        {
+          "active": 170,
+          "retained": 160,
+          "attempts": 579,
+          "successes": 550
+        },
+        {
+          "active": 178,
+          "retained": 163,
+          "attempts": 524,
+          "successes": 495
+        }
+      ]
+    },
+    {
+      "caseNumber": 8,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 154,
+          "retained": 134,
+          "attempts": 480,
+          "successes": 439
+        },
+        {
+          "active": 155,
+          "retained": 137,
+          "attempts": 447,
+          "successes": 394
+        },
+        {
+          "active": 152,
+          "retained": 133,
+          "attempts": 444,
+          "successes": 404
+        },
+        {
+          "active": 135,
+          "retained": 120,
+          "attempts": 364,
+          "successes": 325
+        },
+        {
+          "active": 130,
+          "retained": 112,
+          "attempts": 308,
+          "successes": 281
+        },
+        {
+          "active": 127,
+          "retained": 103,
+          "attempts": 314,
+          "successes": 270
+        },
+        {
+          "active": 115,
+          "retained": 100,
+          "attempts": 266,
+          "successes": 243
+        },
+        {
+          "active": 114,
+          "retained": 91,
+          "attempts": 331,
+          "successes": 299
+        }
+      ]
+    },
+    {
+      "caseNumber": 9,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 115,
+          "retained": 100,
+          "attempts": 349,
+          "successes": 306
+        },
+        {
+          "active": 111,
+          "retained": 91,
+          "attempts": 300,
+          "successes": 267
+        },
+        {
+          "active": 103,
+          "retained": 82,
+          "attempts": 287,
+          "successes": 261
+        },
+        {
+          "active": 110,
+          "retained": 83,
+          "attempts": 335,
+          "successes": 305
+        },
+        {
+          "active": 117,
+          "retained": 90,
+          "attempts": 358,
+          "successes": 306
+        },
+        {
+          "active": 119,
+          "retained": 100,
+          "attempts": 320,
+          "successes": 291
+        },
+        {
+          "active": 118,
+          "retained": 95,
+          "attempts": 363,
+          "successes": 328
+        },
+        {
+          "active": 120,
+          "retained": 97,
+          "attempts": 370,
+          "successes": 331
+        }
+      ]
+    },
+    {
+      "caseNumber": 10,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 125,
+          "retained": 105,
+          "attempts": 439,
+          "successes": 383
+        },
+        {
+          "active": 122,
+          "retained": 103,
+          "attempts": 437,
+          "successes": 381
+        },
+        {
+          "active": 120,
+          "retained": 102,
+          "attempts": 465,
+          "successes": 405
+        },
+        {
+          "active": 124,
+          "retained": 106,
+          "attempts": 464,
+          "successes": 384
+        },
+        {
+          "active": 133,
+          "retained": 109,
+          "attempts": 468,
+          "successes": 407
+        },
+        {
+          "active": 129,
+          "retained": 111,
+          "attempts": 493,
+          "successes": 430
+        },
+        {
+          "active": 137,
+          "retained": 120,
+          "attempts": 470,
+          "successes": 414
+        },
+        {
+          "active": 131,
+          "retained": 112,
+          "attempts": 565,
+          "successes": 503
+        }
+      ]
+    },
+    {
+      "caseNumber": 11,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 83,
+          "retained": 67,
+          "attempts": 339,
+          "successes": 309
+        },
+        {
+          "active": 76,
+          "retained": 64,
+          "attempts": 294,
+          "successes": 262
+        },
+        {
+          "active": 65,
+          "retained": 57,
+          "attempts": 225,
+          "successes": 188
+        },
+        {
+          "active": 63,
+          "retained": 53,
+          "attempts": 221,
+          "successes": 201
+        },
+        {
+          "active": 61,
+          "retained": 53,
+          "attempts": 236,
+          "successes": 215
+        },
+        {
+          "active": 57,
+          "retained": 46,
+          "attempts": 186,
+          "successes": 163
+        },
+        {
+          "active": 47,
+          "retained": 36,
+          "attempts": 179,
+          "successes": 167
+        },
+        {
+          "active": 42,
+          "retained": 29,
+          "attempts": 136,
+          "successes": 123
+        }
+      ]
+    },
+    {
+      "caseNumber": 12,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 195,
+          "retained": 193,
+          "attempts": 558,
+          "successes": 494
+        },
+        {
+          "active": 190,
+          "retained": 188,
+          "attempts": 584,
+          "successes": 528
+        },
+        {
+          "active": 186,
+          "retained": 180,
+          "attempts": 569,
+          "successes": 508
+        },
+        {
+          "active": 178,
+          "retained": 173,
+          "attempts": 568,
+          "successes": 500
+        },
+        {
+          "active": 177,
+          "retained": 169,
+          "attempts": 525,
+          "successes": 466
+        },
+        {
+          "active": 183,
+          "retained": 171,
+          "attempts": 510,
+          "successes": 455
+        },
+        {
+          "active": 178,
+          "retained": 175,
+          "attempts": 553,
+          "successes": 488
+        },
+        {
+          "active": 170,
+          "retained": 164,
+          "attempts": 515,
+          "successes": 458
+        }
+      ]
+    },
+    {
+      "caseNumber": 13,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 143,
+          "retained": 135,
+          "attempts": 501,
+          "successes": 459
+        },
+        {
+          "active": 141,
+          "retained": 126,
+          "attempts": 464,
+          "successes": 412
+        },
+        {
+          "active": 145,
+          "retained": 133,
+          "attempts": 484,
+          "successes": 437
+        },
+        {
+          "active": 152,
+          "retained": 131,
+          "attempts": 534,
+          "successes": 497
+        },
+        {
+          "active": 163,
+          "retained": 144,
+          "attempts": 631,
+          "successes": 591
+        },
+        {
+          "active": 173,
+          "retained": 157,
+          "attempts": 650,
+          "successes": 605
+        },
+        {
+          "active": 176,
+          "retained": 162,
+          "attempts": 642,
+          "successes": 596
+        },
+        {
+          "active": 195,
+          "retained": 176,
+          "attempts": 707,
+          "successes": 671
+        }
+      ]
+    },
+    {
+      "caseNumber": 14,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 132,
+          "retained": 124,
+          "attempts": 366,
+          "successes": 310
+        },
+        {
+          "active": 121,
+          "retained": 114,
+          "attempts": 321,
+          "successes": 280
+        },
+        {
+          "active": 113,
+          "retained": 106,
+          "attempts": 282,
+          "successes": 232
+        },
+        {
+          "active": 95,
+          "retained": 92,
+          "attempts": 244,
+          "successes": 202
+        },
+        {
+          "active": 90,
+          "retained": 85,
+          "attempts": 199,
+          "successes": 181
+        },
+        {
+          "active": 82,
+          "retained": 77,
+          "attempts": 178,
+          "successes": 149
+        },
+        {
+          "active": 71,
+          "retained": 65,
+          "attempts": 162,
+          "successes": 135
+        },
+        {
+          "active": 62,
+          "retained": 62,
+          "attempts": 138,
+          "successes": 112
+        }
+      ]
+    },
+    {
+      "caseNumber": 15,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 146,
+          "retained": 142,
+          "attempts": 635,
+          "successes": 562
+        },
+        {
+          "active": 136,
+          "retained": 130,
+          "attempts": 597,
+          "successes": 533
+        },
+        {
+          "active": 118,
+          "retained": 115,
+          "attempts": 458,
+          "successes": 421
+        },
+        {
+          "active": 104,
+          "retained": 103,
+          "attempts": 448,
+          "successes": 408
+        },
+        {
+          "active": 98,
+          "retained": 94,
+          "attempts": 456,
+          "successes": 399
+        },
+        {
+          "active": 92,
+          "retained": 83,
+          "attempts": 401,
+          "successes": 361
+        },
+        {
+          "active": 94,
+          "retained": 81,
+          "attempts": 424,
+          "successes": 378
+        },
+        {
+          "active": 90,
+          "retained": 80,
+          "attempts": 330,
+          "successes": 300
+        }
+      ]
+    },
+    {
+      "caseNumber": 16,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 125,
+          "retained": 99,
+          "attempts": 343,
+          "successes": 323
+        },
+        {
+          "active": 116,
+          "retained": 103,
+          "attempts": 306,
+          "successes": 284
+        },
+        {
+          "active": 109,
+          "retained": 88,
+          "attempts": 350,
+          "successes": 319
+        },
+        {
+          "active": 116,
+          "retained": 94,
+          "attempts": 342,
+          "successes": 329
+        },
+        {
+          "active": 112,
+          "retained": 99,
+          "attempts": 369,
+          "successes": 339
+        },
+        {
+          "active": 119,
+          "retained": 98,
+          "attempts": 411,
+          "successes": 382
+        },
+        {
+          "active": 121,
+          "retained": 102,
+          "attempts": 441,
+          "successes": 422
+        },
+        {
+          "active": 119,
+          "retained": 103,
+          "attempts": 370,
+          "successes": 356
+        }
+      ]
+    },
+    {
+      "caseNumber": 17,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 144,
+          "retained": 144,
+          "attempts": 231,
+          "successes": 206
+        },
+        {
+          "active": 138,
+          "retained": 130,
+          "attempts": 255,
+          "successes": 220
+        },
+        {
+          "active": 125,
+          "retained": 119,
+          "attempts": 275,
+          "successes": 243
+        },
+        {
+          "active": 107,
+          "retained": 106,
+          "attempts": 152,
+          "successes": 131
+        },
+        {
+          "active": 94,
+          "retained": 92,
+          "attempts": 144,
+          "successes": 129
+        },
+        {
+          "active": 86,
+          "retained": 79,
+          "attempts": 113,
+          "successes": 98
+        },
+        {
+          "active": 83,
+          "retained": 79,
+          "attempts": 101,
+          "successes": 87
+        },
+        {
+          "active": 76,
+          "retained": 71,
+          "attempts": 95,
+          "successes": 81
+        }
+      ]
+    },
+    {
+      "caseNumber": 18,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 143,
+          "retained": 129,
+          "attempts": 375,
+          "successes": 347
+        },
+        {
+          "active": 137,
+          "retained": 119,
+          "attempts": 429,
+          "successes": 399
+        },
+        {
+          "active": 125,
+          "retained": 106,
+          "attempts": 338,
+          "successes": 313
+        },
+        {
+          "active": 137,
+          "retained": 107,
+          "attempts": 380,
+          "successes": 364
+        },
+        {
+          "active": 148,
+          "retained": 124,
+          "attempts": 384,
+          "successes": 355
+        },
+        {
+          "active": 138,
+          "retained": 114,
+          "attempts": 419,
+          "successes": 387
+        },
+        {
+          "active": 121,
+          "retained": 104,
+          "attempts": 317,
+          "successes": 295
+        },
+        {
+          "active": 110,
+          "retained": 94,
+          "attempts": 337,
+          "successes": 314
+        }
+      ]
+    },
+    {
+      "caseNumber": 19,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 107,
+          "retained": 89,
+          "attempts": 381,
+          "successes": 322
+        },
+        {
+          "active": 93,
+          "retained": 79,
+          "attempts": 331,
+          "successes": 287
+        },
+        {
+          "active": 104,
+          "retained": 82,
+          "attempts": 374,
+          "successes": 320
+        },
+        {
+          "active": 105,
+          "retained": 86,
+          "attempts": 412,
+          "successes": 366
+        },
+        {
+          "active": 104,
+          "retained": 93,
+          "attempts": 390,
+          "successes": 331
+        },
+        {
+          "active": 105,
+          "retained": 85,
+          "attempts": 385,
+          "successes": 328
+        },
+        {
+          "active": 121,
+          "retained": 98,
+          "attempts": 472,
+          "successes": 426
+        },
+        {
+          "active": 127,
+          "retained": 109,
+          "attempts": 507,
+          "successes": 456
+        }
+      ]
+    },
+    {
+      "caseNumber": 20,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 77,
+          "retained": 71,
+          "attempts": 271,
+          "successes": 230
+        },
+        {
+          "active": 64,
+          "retained": 51,
+          "attempts": 221,
+          "successes": 182
+        },
+        {
+          "active": 63,
+          "retained": 48,
+          "attempts": 176,
+          "successes": 145
+        },
+        {
+          "active": 63,
+          "retained": 51,
+          "attempts": 228,
+          "successes": 195
+        },
+        {
+          "active": 51,
+          "retained": 41,
+          "attempts": 156,
+          "successes": 136
+        },
+        {
+          "active": 47,
+          "retained": 35,
+          "attempts": 168,
+          "successes": 142
+        },
+        {
+          "active": 49,
+          "retained": 38,
+          "attempts": 163,
+          "successes": 139
+        },
+        {
+          "active": 44,
+          "retained": 33,
+          "attempts": 147,
+          "successes": 115
+        }
+      ]
+    },
+    {
+      "caseNumber": 21,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 183,
+          "retained": 176,
+          "attempts": 434,
+          "successes": 385
+        },
+        {
+          "active": 187,
+          "retained": 178,
+          "attempts": 431,
+          "successes": 395
+        },
+        {
+          "active": 184,
+          "retained": 178,
+          "attempts": 452,
+          "successes": 404
+        },
+        {
+          "active": 179,
+          "retained": 171,
+          "attempts": 469,
+          "successes": 413
+        },
+        {
+          "active": 174,
+          "retained": 170,
+          "attempts": 491,
+          "successes": 441
+        },
+        {
+          "active": 173,
+          "retained": 166,
+          "attempts": 423,
+          "successes": 380
+        },
+        {
+          "active": 161,
+          "retained": 152,
+          "attempts": 353,
+          "successes": 317
+        },
+        {
+          "active": 150,
+          "retained": 146,
+          "attempts": 392,
+          "successes": 350
+        }
+      ]
+    },
+    {
+      "caseNumber": 22,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 122,
+          "retained": 95,
+          "attempts": 421,
+          "successes": 363
+        },
+        {
+          "active": 141,
+          "retained": 109,
+          "attempts": 476,
+          "successes": 432
+        },
+        {
+          "active": 120,
+          "retained": 96,
+          "attempts": 447,
+          "successes": 394
+        },
+        {
+          "active": 116,
+          "retained": 95,
+          "attempts": 452,
+          "successes": 397
+        },
+        {
+          "active": 126,
+          "retained": 98,
+          "attempts": 506,
+          "successes": 421
+        },
+        {
+          "active": 130,
+          "retained": 103,
+          "attempts": 432,
+          "successes": 380
+        },
+        {
+          "active": 136,
+          "retained": 108,
+          "attempts": 553,
+          "successes": 481
+        },
+        {
+          "active": 133,
+          "retained": 106,
+          "attempts": 551,
+          "successes": 493
+        }
+      ]
+    },
+    {
+      "caseNumber": 23,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 142,
+          "retained": 125,
+          "attempts": 330,
+          "successes": 289
+        },
+        {
+          "active": 132,
+          "retained": 114,
+          "attempts": 285,
+          "successes": 252
+        },
+        {
+          "active": 113,
+          "retained": 103,
+          "attempts": 264,
+          "successes": 233
+        },
+        {
+          "active": 96,
+          "retained": 81,
+          "attempts": 262,
+          "successes": 222
+        },
+        {
+          "active": 99,
+          "retained": 73,
+          "attempts": 207,
+          "successes": 179
+        },
+        {
+          "active": 93,
+          "retained": 81,
+          "attempts": 160,
+          "successes": 144
+        },
+        {
+          "active": 83,
+          "retained": 63,
+          "attempts": 177,
+          "successes": 152
+        },
+        {
+          "active": 77,
+          "retained": 58,
+          "attempts": 161,
+          "successes": 143
+        }
+      ]
+    },
+    {
+      "caseNumber": 24,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 101,
+          "retained": 89,
+          "attempts": 391,
+          "successes": 357
+        },
+        {
+          "active": 87,
+          "retained": 76,
+          "attempts": 336,
+          "successes": 307
+        },
+        {
+          "active": 81,
+          "retained": 64,
+          "attempts": 306,
+          "successes": 270
+        },
+        {
+          "active": 77,
+          "retained": 65,
+          "attempts": 315,
+          "successes": 284
+        },
+        {
+          "active": 81,
+          "retained": 61,
+          "attempts": 333,
+          "successes": 294
+        },
+        {
+          "active": 84,
+          "retained": 65,
+          "attempts": 333,
+          "successes": 298
+        },
+        {
+          "active": 85,
+          "retained": 65,
+          "attempts": 329,
+          "successes": 288
+        },
+        {
+          "active": 96,
+          "retained": 74,
+          "attempts": 427,
+          "successes": 387
+        }
+      ]
+    },
+    {
+      "caseNumber": 25,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 124,
+          "retained": 114,
+          "attempts": 453,
+          "successes": 439
+        },
+        {
+          "active": 120,
+          "retained": 106,
+          "attempts": 425,
+          "successes": 416
+        },
+        {
+          "active": 125,
+          "retained": 107,
+          "attempts": 415,
+          "successes": 402
+        },
+        {
+          "active": 126,
+          "retained": 112,
+          "attempts": 458,
+          "successes": 447
+        },
+        {
+          "active": 128,
+          "retained": 110,
+          "attempts": 467,
+          "successes": 450
+        },
+        {
+          "active": 138,
+          "retained": 114,
+          "attempts": 467,
+          "successes": 458
+        },
+        {
+          "active": 142,
+          "retained": 128,
+          "attempts": 595,
+          "successes": 589
+        },
+        {
+          "active": 146,
+          "retained": 129,
+          "attempts": 562,
+          "successes": 557
+        }
+      ]
+    },
+    {
+      "caseNumber": 26,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 135,
+          "retained": 116,
+          "attempts": 476,
+          "successes": 422
+        },
+        {
+          "active": 131,
+          "retained": 113,
+          "attempts": 404,
+          "successes": 348
+        },
+        {
+          "active": 123,
+          "retained": 107,
+          "attempts": 340,
+          "successes": 303
+        },
+        {
+          "active": 113,
+          "retained": 99,
+          "attempts": 375,
+          "successes": 323
+        },
+        {
+          "active": 117,
+          "retained": 95,
+          "attempts": 364,
+          "successes": 307
+        },
+        {
+          "active": 97,
+          "retained": 83,
+          "attempts": 267,
+          "successes": 241
+        },
+        {
+          "active": 100,
+          "retained": 77,
+          "attempts": 317,
+          "successes": 261
+        },
+        {
+          "active": 94,
+          "retained": 75,
+          "attempts": 288,
+          "successes": 250
+        }
+      ]
+    },
+    {
+      "caseNumber": 27,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 108,
+          "retained": 97,
+          "attempts": 360,
+          "successes": 330
+        },
+        {
+          "active": 122,
+          "retained": 91,
+          "attempts": 395,
+          "successes": 348
+        },
+        {
+          "active": 114,
+          "retained": 92,
+          "attempts": 358,
+          "successes": 315
+        },
+        {
+          "active": 121,
+          "retained": 92,
+          "attempts": 428,
+          "successes": 383
+        },
+        {
+          "active": 112,
+          "retained": 96,
+          "attempts": 353,
+          "successes": 307
+        },
+        {
+          "active": 110,
+          "retained": 86,
+          "attempts": 383,
+          "successes": 351
+        },
+        {
+          "active": 111,
+          "retained": 87,
+          "attempts": 388,
+          "successes": 343
+        },
+        {
+          "active": 101,
+          "retained": 88,
+          "attempts": 379,
+          "successes": 339
+        }
+      ]
+    },
+    {
+      "caseNumber": 28,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 147,
+          "retained": 145,
+          "attempts": 504,
+          "successes": 468
+        },
+        {
+          "active": 140,
+          "retained": 130,
+          "attempts": 500,
+          "successes": 463
+        },
+        {
+          "active": 136,
+          "retained": 124,
+          "attempts": 553,
+          "successes": 521
+        },
+        {
+          "active": 139,
+          "retained": 133,
+          "attempts": 592,
+          "successes": 558
+        },
+        {
+          "active": 137,
+          "retained": 127,
+          "attempts": 510,
+          "successes": 480
+        },
+        {
+          "active": 131,
+          "retained": 124,
+          "attempts": 496,
+          "successes": 469
+        },
+        {
+          "active": 130,
+          "retained": 121,
+          "attempts": 514,
+          "successes": 493
+        },
+        {
+          "active": 138,
+          "retained": 126,
+          "attempts": 544,
+          "successes": 536
+        }
+      ]
+    },
+    {
+      "caseNumber": 29,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 111,
+          "retained": 100,
+          "attempts": 450,
+          "successes": 378
+        },
+        {
+          "active": 98,
+          "retained": 88,
+          "attempts": 332,
+          "successes": 286
+        },
+        {
+          "active": 82,
+          "retained": 74,
+          "attempts": 344,
+          "successes": 293
+        },
+        {
+          "active": 61,
+          "retained": 58,
+          "attempts": 218,
+          "successes": 197
+        },
+        {
+          "active": 66,
+          "retained": 48,
+          "attempts": 249,
+          "successes": 206
+        },
+        {
+          "active": 61,
+          "retained": 52,
+          "attempts": 187,
+          "successes": 159
+        },
+        {
+          "active": 50,
+          "retained": 47,
+          "attempts": 192,
+          "successes": 150
+        },
+        {
+          "active": 49,
+          "retained": 38,
+          "attempts": 163,
+          "successes": 132
+        }
+      ]
+    },
+    {
+      "caseNumber": 30,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 152,
+          "retained": 138,
+          "attempts": 323,
+          "successes": 299
+        },
+        {
+          "active": 145,
+          "retained": 133,
+          "attempts": 275,
+          "successes": 247
+        },
+        {
+          "active": 149,
+          "retained": 132,
+          "attempts": 313,
+          "successes": 283
+        },
+        {
+          "active": 143,
+          "retained": 131,
+          "attempts": 234,
+          "successes": 205
+        },
+        {
+          "active": 130,
+          "retained": 118,
+          "attempts": 254,
+          "successes": 225
+        },
+        {
+          "active": 129,
+          "retained": 108,
+          "attempts": 204,
+          "successes": 177
+        },
+        {
+          "active": 127,
+          "retained": 114,
+          "attempts": 284,
+          "successes": 253
+        },
+        {
+          "active": 118,
+          "retained": 109,
+          "attempts": 225,
+          "successes": 198
+        }
+      ]
+    },
+    {
+      "caseNumber": 31,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 126,
+          "retained": 109,
+          "attempts": 528,
+          "successes": 479
+        },
+        {
+          "active": 122,
+          "retained": 98,
+          "attempts": 434,
+          "successes": 393
+        },
+        {
+          "active": 129,
+          "retained": 107,
+          "attempts": 467,
+          "successes": 411
+        },
+        {
+          "active": 123,
+          "retained": 107,
+          "attempts": 472,
+          "successes": 427
+        },
+        {
+          "active": 117,
+          "retained": 99,
+          "attempts": 500,
+          "successes": 460
+        },
+        {
+          "active": 124,
+          "retained": 103,
+          "attempts": 514,
+          "successes": 458
+        },
+        {
+          "active": 130,
+          "retained": 112,
+          "attempts": 579,
+          "successes": 530
+        },
+        {
+          "active": 131,
+          "retained": 114,
+          "attempts": 585,
+          "successes": 538
+        }
+      ]
+    },
+    {
+      "caseNumber": 32,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 111,
+          "retained": 95,
+          "attempts": 269,
+          "successes": 233
+        },
+        {
+          "active": 106,
+          "retained": 98,
+          "attempts": 250,
+          "successes": 220
+        },
+        {
+          "active": 87,
+          "retained": 80,
+          "attempts": 170,
+          "successes": 152
+        },
+        {
+          "active": 83,
+          "retained": 71,
+          "attempts": 151,
+          "successes": 127
+        },
+        {
+          "active": 74,
+          "retained": 63,
+          "attempts": 174,
+          "successes": 155
+        },
+        {
+          "active": 69,
+          "retained": 58,
+          "attempts": 155,
+          "successes": 137
+        },
+        {
+          "active": 66,
+          "retained": 55,
+          "attempts": 146,
+          "successes": 125
+        },
+        {
+          "active": 57,
+          "retained": 50,
+          "attempts": 92,
+          "successes": 81
+        }
+      ]
+    },
+    {
+      "caseNumber": 33,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 140,
+          "retained": 128,
+          "attempts": 342,
+          "successes": 291
+        },
+        {
+          "active": 132,
+          "retained": 125,
+          "attempts": 342,
+          "successes": 282
+        },
+        {
+          "active": 127,
+          "retained": 121,
+          "attempts": 346,
+          "successes": 296
+        },
+        {
+          "active": 113,
+          "retained": 104,
+          "attempts": 297,
+          "successes": 248
+        },
+        {
+          "active": 104,
+          "retained": 93,
+          "attempts": 263,
+          "successes": 231
+        },
+        {
+          "active": 98,
+          "retained": 93,
+          "attempts": 259,
+          "successes": 222
+        },
+        {
+          "active": 100,
+          "retained": 85,
+          "attempts": 260,
+          "successes": 219
+        },
+        {
+          "active": 97,
+          "retained": 83,
+          "attempts": 257,
+          "successes": 221
+        }
+      ]
+    },
+    {
+      "caseNumber": 34,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 145,
+          "retained": 131,
+          "attempts": 381,
+          "successes": 368
+        },
+        {
+          "active": 134,
+          "retained": 116,
+          "attempts": 400,
+          "successes": 380
+        },
+        {
+          "active": 139,
+          "retained": 112,
+          "attempts": 387,
+          "successes": 376
+        },
+        {
+          "active": 142,
+          "retained": 122,
+          "attempts": 313,
+          "successes": 306
+        },
+        {
+          "active": 150,
+          "retained": 129,
+          "attempts": 371,
+          "successes": 361
+        },
+        {
+          "active": 158,
+          "retained": 129,
+          "attempts": 392,
+          "successes": 381
+        },
+        {
+          "active": 168,
+          "retained": 145,
+          "attempts": 478,
+          "successes": 464
+        },
+        {
+          "active": 174,
+          "retained": 145,
+          "attempts": 523,
+          "successes": 517
+        }
+      ]
+    },
+    {
+      "caseNumber": 35,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 81,
+          "retained": 72,
+          "attempts": 300,
+          "successes": 284
+        },
+        {
+          "active": 74,
+          "retained": 60,
+          "attempts": 256,
+          "successes": 233
+        },
+        {
+          "active": 67,
+          "retained": 61,
+          "attempts": 221,
+          "successes": 211
+        },
+        {
+          "active": 57,
+          "retained": 52,
+          "attempts": 188,
+          "successes": 176
+        },
+        {
+          "active": 53,
+          "retained": 47,
+          "attempts": 184,
+          "successes": 173
+        },
+        {
+          "active": 58,
+          "retained": 43,
+          "attempts": 201,
+          "successes": 188
+        },
+        {
+          "active": 54,
+          "retained": 43,
+          "attempts": 170,
+          "successes": 158
+        },
+        {
+          "active": 52,
+          "retained": 44,
+          "attempts": 182,
+          "successes": 167
+        }
+      ]
+    },
+    {
+      "caseNumber": 36,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 151,
+          "retained": 142,
+          "attempts": 458,
+          "successes": 397
+        },
+        {
+          "active": 147,
+          "retained": 135,
+          "attempts": 514,
+          "successes": 452
+        },
+        {
+          "active": 146,
+          "retained": 129,
+          "attempts": 517,
+          "successes": 451
+        },
+        {
+          "active": 142,
+          "retained": 130,
+          "attempts": 417,
+          "successes": 356
+        },
+        {
+          "active": 133,
+          "retained": 121,
+          "attempts": 412,
+          "successes": 349
+        },
+        {
+          "active": 135,
+          "retained": 117,
+          "attempts": 468,
+          "successes": 388
+        },
+        {
+          "active": 147,
+          "retained": 123,
+          "attempts": 557,
+          "successes": 478
+        },
+        {
+          "active": 147,
+          "retained": 132,
+          "attempts": 492,
+          "successes": 420
+        }
+      ]
+    },
+    {
+      "caseNumber": 37,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 208,
+          "retained": 200,
+          "attempts": 702,
+          "successes": 599
+        },
+        {
+          "active": 206,
+          "retained": 203,
+          "attempts": 876,
+          "successes": 775
+        },
+        {
+          "active": 204,
+          "retained": 196,
+          "attempts": 873,
+          "successes": 739
+        },
+        {
+          "active": 212,
+          "retained": 203,
+          "attempts": 869,
+          "successes": 783
+        },
+        {
+          "active": 213,
+          "retained": 204,
+          "attempts": 861,
+          "successes": 754
+        },
+        {
+          "active": 213,
+          "retained": 203,
+          "attempts": 813,
+          "successes": 735
+        },
+        {
+          "active": 222,
+          "retained": 212,
+          "attempts": 950,
+          "successes": 853
+        },
+        {
+          "active": 224,
+          "retained": 219,
+          "attempts": 953,
+          "successes": 880
+        }
+      ]
+    },
+    {
+      "caseNumber": 38,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 93,
+          "retained": 79,
+          "attempts": 171,
+          "successes": 149
+        },
+        {
+          "active": 90,
+          "retained": 76,
+          "attempts": 157,
+          "successes": 139
+        },
+        {
+          "active": 90,
+          "retained": 76,
+          "attempts": 154,
+          "successes": 130
+        },
+        {
+          "active": 82,
+          "retained": 68,
+          "attempts": 128,
+          "successes": 114
+        },
+        {
+          "active": 73,
+          "retained": 61,
+          "attempts": 107,
+          "successes": 97
+        },
+        {
+          "active": 55,
+          "retained": 51,
+          "attempts": 64,
+          "successes": 52
+        },
+        {
+          "active": 53,
+          "retained": 38,
+          "attempts": 62,
+          "successes": 53
+        },
+        {
+          "active": 45,
+          "retained": 41,
+          "attempts": 62,
+          "successes": 53
+        }
+      ]
+    },
+    {
+      "caseNumber": 39,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 112,
+          "retained": 102,
+          "attempts": 448,
+          "successes": 398
+        },
+        {
+          "active": 108,
+          "retained": 98,
+          "attempts": 454,
+          "successes": 388
+        },
+        {
+          "active": 94,
+          "retained": 86,
+          "attempts": 411,
+          "successes": 371
+        },
+        {
+          "active": 95,
+          "retained": 84,
+          "attempts": 414,
+          "successes": 367
+        },
+        {
+          "active": 88,
+          "retained": 82,
+          "attempts": 351,
+          "successes": 318
+        },
+        {
+          "active": 84,
+          "retained": 71,
+          "attempts": 358,
+          "successes": 319
+        },
+        {
+          "active": 86,
+          "retained": 71,
+          "attempts": 372,
+          "successes": 328
+        },
+        {
+          "active": 87,
+          "retained": 71,
+          "attempts": 370,
+          "successes": 334
+        }
+      ]
+    },
+    {
+      "caseNumber": 40,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 122,
+          "retained": 106,
+          "attempts": 534,
+          "successes": 495
+        },
+        {
+          "active": 109,
+          "retained": 96,
+          "attempts": 439,
+          "successes": 424
+        },
+        {
+          "active": 104,
+          "retained": 89,
+          "attempts": 446,
+          "successes": 431
+        },
+        {
+          "active": 120,
+          "retained": 92,
+          "attempts": 485,
+          "successes": 459
+        },
+        {
+          "active": 123,
+          "retained": 111,
+          "attempts": 547,
+          "successes": 524
+        },
+        {
+          "active": 121,
+          "retained": 107,
+          "attempts": 574,
+          "successes": 540
+        },
+        {
+          "active": 125,
+          "retained": 107,
+          "attempts": 533,
+          "successes": 511
+        },
+        {
+          "active": 140,
+          "retained": 120,
+          "attempts": 670,
+          "successes": 646
+        }
+      ]
+    },
+    {
+      "caseNumber": 41,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 135,
+          "retained": 126,
+          "attempts": 235,
+          "successes": 206
+        },
+        {
+          "active": 129,
+          "retained": 121,
+          "attempts": 241,
+          "successes": 214
+        },
+        {
+          "active": 114,
+          "retained": 110,
+          "attempts": 212,
+          "successes": 184
+        },
+        {
+          "active": 101,
+          "retained": 95,
+          "attempts": 220,
+          "successes": 193
+        },
+        {
+          "active": 89,
+          "retained": 88,
+          "attempts": 154,
+          "successes": 138
+        },
+        {
+          "active": 75,
+          "retained": 73,
+          "attempts": 126,
+          "successes": 108
+        },
+        {
+          "active": 61,
+          "retained": 56,
+          "attempts": 95,
+          "successes": 77
+        },
+        {
+          "active": 57,
+          "retained": 46,
+          "attempts": 112,
+          "successes": 100
+        }
+      ]
+    },
+    {
+      "caseNumber": 42,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 84,
+          "retained": 62,
+          "attempts": 242,
+          "successes": 208
+        },
+        {
+          "active": 72,
+          "retained": 64,
+          "attempts": 183,
+          "successes": 170
+        },
+        {
+          "active": 60,
+          "retained": 51,
+          "attempts": 161,
+          "successes": 134
+        },
+        {
+          "active": 63,
+          "retained": 49,
+          "attempts": 199,
+          "successes": 169
+        },
+        {
+          "active": 60,
+          "retained": 50,
+          "attempts": 171,
+          "successes": 138
+        },
+        {
+          "active": 58,
+          "retained": 42,
+          "attempts": 138,
+          "successes": 118
+        },
+        {
+          "active": 53,
+          "retained": 42,
+          "attempts": 136,
+          "successes": 118
+        },
+        {
+          "active": 53,
+          "retained": 40,
+          "attempts": 180,
+          "successes": 148
+        }
+      ]
+    },
+    {
+      "caseNumber": 43,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 151,
+          "retained": 139,
+          "attempts": 379,
+          "successes": 362
+        },
+        {
+          "active": 154,
+          "retained": 144,
+          "attempts": 407,
+          "successes": 381
+        },
+        {
+          "active": 152,
+          "retained": 140,
+          "attempts": 415,
+          "successes": 386
+        },
+        {
+          "active": 152,
+          "retained": 143,
+          "attempts": 491,
+          "successes": 468
+        },
+        {
+          "active": 154,
+          "retained": 142,
+          "attempts": 485,
+          "successes": 447
+        },
+        {
+          "active": 153,
+          "retained": 147,
+          "attempts": 504,
+          "successes": 477
+        },
+        {
+          "active": 156,
+          "retained": 145,
+          "attempts": 443,
+          "successes": 412
+        },
+        {
+          "active": 167,
+          "retained": 155,
+          "attempts": 486,
+          "successes": 458
+        }
+      ]
+    },
+    {
+      "caseNumber": 44,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 114,
+          "retained": 107,
+          "attempts": 410,
+          "successes": 362
+        },
+        {
+          "active": 106,
+          "retained": 98,
+          "attempts": 316,
+          "successes": 278
+        },
+        {
+          "active": 85,
+          "retained": 74,
+          "attempts": 254,
+          "successes": 230
+        },
+        {
+          "active": 74,
+          "retained": 61,
+          "attempts": 225,
+          "successes": 203
+        },
+        {
+          "active": 67,
+          "retained": 50,
+          "attempts": 217,
+          "successes": 195
+        },
+        {
+          "active": 73,
+          "retained": 54,
+          "attempts": 186,
+          "successes": 166
+        },
+        {
+          "active": 72,
+          "retained": 59,
+          "attempts": 187,
+          "successes": 164
+        },
+        {
+          "active": 64,
+          "retained": 57,
+          "attempts": 185,
+          "successes": 167
+        }
+      ]
+    },
+    {
+      "caseNumber": 45,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 117,
+          "retained": 91,
+          "attempts": 334,
+          "successes": 317
+        },
+        {
+          "active": 119,
+          "retained": 95,
+          "attempts": 343,
+          "successes": 323
+        },
+        {
+          "active": 113,
+          "retained": 83,
+          "attempts": 379,
+          "successes": 364
+        },
+        {
+          "active": 107,
+          "retained": 84,
+          "attempts": 365,
+          "successes": 348
+        },
+        {
+          "active": 100,
+          "retained": 82,
+          "attempts": 326,
+          "successes": 316
+        },
+        {
+          "active": 97,
+          "retained": 81,
+          "attempts": 298,
+          "successes": 281
+        },
+        {
+          "active": 101,
+          "retained": 74,
+          "attempts": 342,
+          "successes": 331
+        },
+        {
+          "active": 104,
+          "retained": 77,
+          "attempts": 334,
+          "successes": 312
+        }
+      ]
+    },
+    {
+      "caseNumber": 46,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 141,
+          "retained": 132,
+          "attempts": 445,
+          "successes": 425
+        },
+        {
+          "active": 138,
+          "retained": 127,
+          "attempts": 457,
+          "successes": 424
+        },
+        {
+          "active": 136,
+          "retained": 129,
+          "attempts": 460,
+          "successes": 446
+        },
+        {
+          "active": 142,
+          "retained": 129,
+          "attempts": 568,
+          "successes": 543
+        },
+        {
+          "active": 135,
+          "retained": 129,
+          "attempts": 569,
+          "successes": 544
+        },
+        {
+          "active": 137,
+          "retained": 123,
+          "attempts": 525,
+          "successes": 506
+        },
+        {
+          "active": 132,
+          "retained": 125,
+          "attempts": 518,
+          "successes": 505
+        },
+        {
+          "active": 138,
+          "retained": 129,
+          "attempts": 629,
+          "successes": 606
+        }
+      ]
+    },
+    {
+      "caseNumber": 47,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 136,
+          "retained": 131,
+          "attempts": 363,
+          "successes": 308
+        },
+        {
+          "active": 118,
+          "retained": 114,
+          "attempts": 234,
+          "successes": 203
+        },
+        {
+          "active": 116,
+          "retained": 106,
+          "attempts": 243,
+          "successes": 225
+        },
+        {
+          "active": 99,
+          "retained": 97,
+          "attempts": 215,
+          "successes": 178
+        },
+        {
+          "active": 87,
+          "retained": 83,
+          "attempts": 176,
+          "successes": 155
+        },
+        {
+          "active": 73,
+          "retained": 70,
+          "attempts": 126,
+          "successes": 108
+        },
+        {
+          "active": 59,
+          "retained": 57,
+          "attempts": 132,
+          "successes": 111
+        },
+        {
+          "active": 40,
+          "retained": 37,
+          "attempts": 33,
+          "successes": 26
+        }
+      ]
+    },
+    {
+      "caseNumber": 48,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 110,
+          "retained": 94,
+          "attempts": 217,
+          "successes": 196
+        },
+        {
+          "active": 103,
+          "retained": 84,
+          "attempts": 212,
+          "successes": 200
+        },
+        {
+          "active": 118,
+          "retained": 82,
+          "attempts": 223,
+          "successes": 207
+        },
+        {
+          "active": 113,
+          "retained": 92,
+          "attempts": 242,
+          "successes": 225
+        },
+        {
+          "active": 103,
+          "retained": 88,
+          "attempts": 233,
+          "successes": 211
+        },
+        {
+          "active": 106,
+          "retained": 91,
+          "attempts": 236,
+          "successes": 219
+        },
+        {
+          "active": 106,
+          "retained": 79,
+          "attempts": 238,
+          "successes": 227
+        },
+        {
+          "active": 107,
+          "retained": 78,
+          "attempts": 184,
+          "successes": 159
+        }
+      ]
+    },
+    {
+      "caseNumber": 49,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 130,
+          "retained": 127,
+          "attempts": 379,
+          "successes": 325
+        },
+        {
+          "active": 127,
+          "retained": 114,
+          "attempts": 422,
+          "successes": 376
+        },
+        {
+          "active": 117,
+          "retained": 112,
+          "attempts": 395,
+          "successes": 330
+        },
+        {
+          "active": 108,
+          "retained": 102,
+          "attempts": 413,
+          "successes": 350
+        },
+        {
+          "active": 112,
+          "retained": 99,
+          "attempts": 407,
+          "successes": 356
+        },
+        {
+          "active": 123,
+          "retained": 107,
+          "attempts": 422,
+          "successes": 366
+        },
+        {
+          "active": 138,
+          "retained": 119,
+          "attempts": 531,
+          "successes": 463
+        },
+        {
+          "active": 133,
+          "retained": 122,
+          "attempts": 475,
+          "successes": 423
+        }
+      ]
+    },
+    {
+      "caseNumber": 50,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 70,
+          "retained": 61,
+          "attempts": 166,
+          "successes": 143
+        },
+        {
+          "active": 57,
+          "retained": 50,
+          "attempts": 123,
+          "successes": 102
+        },
+        {
+          "active": 56,
+          "retained": 46,
+          "attempts": 131,
+          "successes": 108
+        },
+        {
+          "active": 54,
+          "retained": 43,
+          "attempts": 86,
+          "successes": 79
+        },
+        {
+          "active": 52,
+          "retained": 43,
+          "attempts": 103,
+          "successes": 82
+        },
+        {
+          "active": 50,
+          "retained": 38,
+          "attempts": 71,
+          "successes": 58
+        },
+        {
+          "active": 43,
+          "retained": 38,
+          "attempts": 45,
+          "successes": 34
+        },
+        {
+          "active": 43,
+          "retained": 29,
+          "attempts": 52,
+          "successes": 44
+        }
+      ]
+    },
+    {
+      "caseNumber": 51,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 153,
+          "retained": 145,
+          "attempts": 488,
+          "successes": 443
+        },
+        {
+          "active": 155,
+          "retained": 138,
+          "attempts": 575,
+          "successes": 532
+        },
+        {
+          "active": 153,
+          "retained": 135,
+          "attempts": 536,
+          "successes": 483
+        },
+        {
+          "active": 151,
+          "retained": 129,
+          "attempts": 502,
+          "successes": 460
+        },
+        {
+          "active": 151,
+          "retained": 128,
+          "attempts": 506,
+          "successes": 465
+        },
+        {
+          "active": 148,
+          "retained": 132,
+          "attempts": 492,
+          "successes": 459
+        },
+        {
+          "active": 155,
+          "retained": 134,
+          "attempts": 523,
+          "successes": 474
+        },
+        {
+          "active": 156,
+          "retained": 139,
+          "attempts": 549,
+          "successes": 500
+        }
+      ]
+    },
+    {
+      "caseNumber": 52,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 138,
+          "retained": 111,
+          "attempts": 601,
+          "successes": 573
+        },
+        {
+          "active": 138,
+          "retained": 115,
+          "attempts": 569,
+          "successes": 553
+        },
+        {
+          "active": 132,
+          "retained": 112,
+          "attempts": 602,
+          "successes": 581
+        },
+        {
+          "active": 125,
+          "retained": 107,
+          "attempts": 492,
+          "successes": 482
+        },
+        {
+          "active": 136,
+          "retained": 112,
+          "attempts": 636,
+          "successes": 616
+        },
+        {
+          "active": 144,
+          "retained": 121,
+          "attempts": 628,
+          "successes": 619
+        },
+        {
+          "active": 144,
+          "retained": 126,
+          "attempts": 612,
+          "successes": 610
+        },
+        {
+          "active": 139,
+          "retained": 120,
+          "attempts": 656,
+          "successes": 642
+        }
+      ]
+    },
+    {
+      "caseNumber": 53,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 87,
+          "retained": 73,
+          "attempts": 165,
+          "successes": 153
+        },
+        {
+          "active": 88,
+          "retained": 67,
+          "attempts": 169,
+          "successes": 159
+        },
+        {
+          "active": 83,
+          "retained": 67,
+          "attempts": 178,
+          "successes": 168
+        },
+        {
+          "active": 82,
+          "retained": 56,
+          "attempts": 128,
+          "successes": 123
+        },
+        {
+          "active": 81,
+          "retained": 65,
+          "attempts": 130,
+          "successes": 126
+        },
+        {
+          "active": 75,
+          "retained": 57,
+          "attempts": 129,
+          "successes": 112
+        },
+        {
+          "active": 78,
+          "retained": 56,
+          "attempts": 106,
+          "successes": 98
+        },
+        {
+          "active": 57,
+          "retained": 42,
+          "attempts": 74,
+          "successes": 68
+        }
+      ]
+    },
+    {
+      "caseNumber": 54,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 102,
+          "retained": 83,
+          "attempts": 239,
+          "successes": 213
+        },
+        {
+          "active": 98,
+          "retained": 72,
+          "attempts": 232,
+          "successes": 215
+        },
+        {
+          "active": 97,
+          "retained": 73,
+          "attempts": 226,
+          "successes": 214
+        },
+        {
+          "active": 96,
+          "retained": 74,
+          "attempts": 228,
+          "successes": 212
+        },
+        {
+          "active": 92,
+          "retained": 66,
+          "attempts": 221,
+          "successes": 215
+        },
+        {
+          "active": 90,
+          "retained": 63,
+          "attempts": 185,
+          "successes": 164
+        },
+        {
+          "active": 76,
+          "retained": 56,
+          "attempts": 140,
+          "successes": 131
+        },
+        {
+          "active": 91,
+          "retained": 59,
+          "attempts": 198,
+          "successes": 183
+        }
+      ]
+    },
+    {
+      "caseNumber": 55,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 123,
+          "retained": 109,
+          "attempts": 383,
+          "successes": 332
+        },
+        {
+          "active": 111,
+          "retained": 102,
+          "attempts": 351,
+          "successes": 304
+        },
+        {
+          "active": 107,
+          "retained": 96,
+          "attempts": 403,
+          "successes": 366
+        },
+        {
+          "active": 104,
+          "retained": 91,
+          "attempts": 383,
+          "successes": 346
+        },
+        {
+          "active": 110,
+          "retained": 93,
+          "attempts": 357,
+          "successes": 313
+        },
+        {
+          "active": 118,
+          "retained": 103,
+          "attempts": 398,
+          "successes": 364
+        },
+        {
+          "active": 113,
+          "retained": 101,
+          "attempts": 412,
+          "successes": 380
+        },
+        {
+          "active": 114,
+          "retained": 102,
+          "attempts": 410,
+          "successes": 382
+        }
+      ]
+    },
+    {
+      "caseNumber": 56,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 113,
+          "retained": 112,
+          "attempts": 385,
+          "successes": 345
+        },
+        {
+          "active": 106,
+          "retained": 95,
+          "attempts": 371,
+          "successes": 329
+        },
+        {
+          "active": 92,
+          "retained": 89,
+          "attempts": 296,
+          "successes": 265
+        },
+        {
+          "active": 81,
+          "retained": 75,
+          "attempts": 235,
+          "successes": 203
+        },
+        {
+          "active": 70,
+          "retained": 65,
+          "attempts": 227,
+          "successes": 199
+        },
+        {
+          "active": 61,
+          "retained": 58,
+          "attempts": 179,
+          "successes": 164
+        },
+        {
+          "active": 47,
+          "retained": 46,
+          "attempts": 149,
+          "successes": 122
+        },
+        {
+          "active": 42,
+          "retained": 38,
+          "attempts": 107,
+          "successes": 99
+        }
+      ]
+    },
+    {
+      "caseNumber": 57,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 99,
+          "retained": 87,
+          "attempts": 234,
+          "successes": 224
+        },
+        {
+          "active": 104,
+          "retained": 83,
+          "attempts": 237,
+          "successes": 230
+        },
+        {
+          "active": 95,
+          "retained": 73,
+          "attempts": 233,
+          "successes": 225
+        },
+        {
+          "active": 92,
+          "retained": 76,
+          "attempts": 218,
+          "successes": 211
+        },
+        {
+          "active": 104,
+          "retained": 80,
+          "attempts": 236,
+          "successes": 227
+        },
+        {
+          "active": 106,
+          "retained": 80,
+          "attempts": 218,
+          "successes": 211
+        },
+        {
+          "active": 102,
+          "retained": 89,
+          "attempts": 217,
+          "successes": 205
+        },
+        {
+          "active": 101,
+          "retained": 85,
+          "attempts": 175,
+          "successes": 167
+        }
+      ]
+    },
+    {
+      "caseNumber": 58,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 96,
+          "retained": 86,
+          "attempts": 319,
+          "successes": 285
+        },
+        {
+          "active": 96,
+          "retained": 80,
+          "attempts": 283,
+          "successes": 246
+        },
+        {
+          "active": 87,
+          "retained": 73,
+          "attempts": 336,
+          "successes": 293
+        },
+        {
+          "active": 94,
+          "retained": 73,
+          "attempts": 304,
+          "successes": 266
+        },
+        {
+          "active": 98,
+          "retained": 84,
+          "attempts": 322,
+          "successes": 280
+        },
+        {
+          "active": 104,
+          "retained": 80,
+          "attempts": 416,
+          "successes": 359
+        },
+        {
+          "active": 96,
+          "retained": 76,
+          "attempts": 352,
+          "successes": 318
+        },
+        {
+          "active": 101,
+          "retained": 75,
+          "attempts": 372,
+          "successes": 340
+        }
+      ]
+    },
+    {
+      "caseNumber": 59,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 204,
+          "retained": 195,
+          "attempts": 653,
+          "successes": 576
+        },
+        {
+          "active": 188,
+          "retained": 183,
+          "attempts": 565,
+          "successes": 503
+        },
+        {
+          "active": 182,
+          "retained": 173,
+          "attempts": 572,
+          "successes": 493
+        },
+        {
+          "active": 169,
+          "retained": 158,
+          "attempts": 541,
+          "successes": 476
+        },
+        {
+          "active": 162,
+          "retained": 149,
+          "attempts": 414,
+          "successes": 371
+        },
+        {
+          "active": 156,
+          "retained": 147,
+          "attempts": 441,
+          "successes": 374
+        },
+        {
+          "active": 158,
+          "retained": 145,
+          "attempts": 413,
+          "successes": 344
+        },
+        {
+          "active": 156,
+          "retained": 141,
+          "attempts": 439,
+          "successes": 372
+        }
+      ]
+    },
+    {
+      "caseNumber": 60,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 129,
+          "retained": 119,
+          "attempts": 456,
+          "successes": 433
+        },
+        {
+          "active": 134,
+          "retained": 115,
+          "attempts": 520,
+          "successes": 498
+        },
+        {
+          "active": 137,
+          "retained": 117,
+          "attempts": 494,
+          "successes": 469
+        },
+        {
+          "active": 127,
+          "retained": 119,
+          "attempts": 523,
+          "successes": 499
+        },
+        {
+          "active": 125,
+          "retained": 103,
+          "attempts": 511,
+          "successes": 488
+        },
+        {
+          "active": 121,
+          "retained": 109,
+          "attempts": 415,
+          "successes": 389
+        },
+        {
+          "active": 123,
+          "retained": 102,
+          "attempts": 461,
+          "successes": 433
+        },
+        {
+          "active": 123,
+          "retained": 108,
+          "attempts": 445,
+          "successes": 414
+        }
+      ]
+    },
+    {
+      "caseNumber": 61,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 82,
+          "retained": 67,
+          "attempts": 290,
+          "successes": 245
+        },
+        {
+          "active": 101,
+          "retained": 71,
+          "attempts": 422,
+          "successes": 353
+        },
+        {
+          "active": 94,
+          "retained": 80,
+          "attempts": 385,
+          "successes": 344
+        },
+        {
+          "active": 88,
+          "retained": 67,
+          "attempts": 358,
+          "successes": 302
+        },
+        {
+          "active": 92,
+          "retained": 67,
+          "attempts": 382,
+          "successes": 329
+        },
+        {
+          "active": 102,
+          "retained": 74,
+          "attempts": 401,
+          "successes": 357
+        },
+        {
+          "active": 106,
+          "retained": 91,
+          "attempts": 449,
+          "successes": 392
+        },
+        {
+          "active": 108,
+          "retained": 87,
+          "attempts": 419,
+          "successes": 375
+        }
+      ]
+    },
+    {
+      "caseNumber": 62,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 112,
+          "retained": 90,
+          "attempts": 345,
+          "successes": 318
+        },
+        {
+          "active": 122,
+          "retained": 89,
+          "attempts": 396,
+          "successes": 360
+        },
+        {
+          "active": 121,
+          "retained": 97,
+          "attempts": 374,
+          "successes": 334
+        },
+        {
+          "active": 114,
+          "retained": 93,
+          "attempts": 390,
+          "successes": 351
+        },
+        {
+          "active": 112,
+          "retained": 84,
+          "attempts": 337,
+          "successes": 308
+        },
+        {
+          "active": 107,
+          "retained": 87,
+          "attempts": 279,
+          "successes": 242
+        },
+        {
+          "active": 106,
+          "retained": 84,
+          "attempts": 276,
+          "successes": 254
+        },
+        {
+          "active": 96,
+          "retained": 79,
+          "attempts": 232,
+          "successes": 203
+        }
+      ]
+    },
+    {
+      "caseNumber": 63,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 106,
+          "retained": 87,
+          "attempts": 305,
+          "successes": 271
+        },
+        {
+          "active": 102,
+          "retained": 82,
+          "attempts": 240,
+          "successes": 202
+        },
+        {
+          "active": 106,
+          "retained": 80,
+          "attempts": 286,
+          "successes": 258
+        },
+        {
+          "active": 97,
+          "retained": 84,
+          "attempts": 270,
+          "successes": 237
+        },
+        {
+          "active": 99,
+          "retained": 75,
+          "attempts": 297,
+          "successes": 258
+        },
+        {
+          "active": 98,
+          "retained": 73,
+          "attempts": 253,
+          "successes": 228
+        },
+        {
+          "active": 86,
+          "retained": 72,
+          "attempts": 243,
+          "successes": 214
+        },
+        {
+          "active": 75,
+          "retained": 59,
+          "attempts": 208,
+          "successes": 185
+        }
+      ]
+    },
+    {
+      "caseNumber": 64,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 129,
+          "retained": 124,
+          "attempts": 285,
+          "successes": 260
+        },
+        {
+          "active": 123,
+          "retained": 109,
+          "attempts": 210,
+          "successes": 188
+        },
+        {
+          "active": 116,
+          "retained": 103,
+          "attempts": 256,
+          "successes": 234
+        },
+        {
+          "active": 108,
+          "retained": 100,
+          "attempts": 177,
+          "successes": 162
+        },
+        {
+          "active": 107,
+          "retained": 97,
+          "attempts": 239,
+          "successes": 222
+        },
+        {
+          "active": 112,
+          "retained": 101,
+          "attempts": 226,
+          "successes": 212
+        },
+        {
+          "active": 123,
+          "retained": 108,
+          "attempts": 232,
+          "successes": 209
+        },
+        {
+          "active": 132,
+          "retained": 121,
+          "attempts": 334,
+          "successes": 314
+        }
+      ]
+    },
+    {
+      "caseNumber": 65,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 127,
+          "retained": 99,
+          "attempts": 282,
+          "successes": 246
+        },
+        {
+          "active": 128,
+          "retained": 102,
+          "attempts": 267,
+          "successes": 226
+        },
+        {
+          "active": 134,
+          "retained": 106,
+          "attempts": 210,
+          "successes": 182
+        },
+        {
+          "active": 119,
+          "retained": 102,
+          "attempts": 177,
+          "successes": 159
+        },
+        {
+          "active": 106,
+          "retained": 84,
+          "attempts": 161,
+          "successes": 137
+        },
+        {
+          "active": 103,
+          "retained": 77,
+          "attempts": 144,
+          "successes": 129
+        },
+        {
+          "active": 98,
+          "retained": 74,
+          "attempts": 153,
+          "successes": 129
+        },
+        {
+          "active": 97,
+          "retained": 78,
+          "attempts": 117,
+          "successes": 99
+        }
+      ]
+    },
+    {
+      "caseNumber": 66,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 172,
+          "retained": 164,
+          "attempts": 350,
+          "successes": 327
+        },
+        {
+          "active": 163,
+          "retained": 155,
+          "attempts": 314,
+          "successes": 294
+        },
+        {
+          "active": 160,
+          "retained": 148,
+          "attempts": 286,
+          "successes": 270
+        },
+        {
+          "active": 151,
+          "retained": 140,
+          "attempts": 273,
+          "successes": 263
+        },
+        {
+          "active": 143,
+          "retained": 133,
+          "attempts": 331,
+          "successes": 308
+        },
+        {
+          "active": 142,
+          "retained": 125,
+          "attempts": 303,
+          "successes": 290
+        },
+        {
+          "active": 154,
+          "retained": 132,
+          "attempts": 277,
+          "successes": 257
+        },
+        {
+          "active": 151,
+          "retained": 137,
+          "attempts": 380,
+          "successes": 356
+        }
+      ]
+    },
+    {
+      "caseNumber": 67,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 119,
+          "retained": 96,
+          "attempts": 446,
+          "successes": 406
+        },
+        {
+          "active": 128,
+          "retained": 102,
+          "attempts": 489,
+          "successes": 462
+        },
+        {
+          "active": 120,
+          "retained": 101,
+          "attempts": 467,
+          "successes": 431
+        },
+        {
+          "active": 122,
+          "retained": 99,
+          "attempts": 530,
+          "successes": 500
+        },
+        {
+          "active": 139,
+          "retained": 106,
+          "attempts": 557,
+          "successes": 524
+        },
+        {
+          "active": 149,
+          "retained": 119,
+          "attempts": 573,
+          "successes": 556
+        },
+        {
+          "active": 141,
+          "retained": 124,
+          "attempts": 579,
+          "successes": 553
+        },
+        {
+          "active": 146,
+          "retained": 124,
+          "attempts": 610,
+          "successes": 575
+        }
+      ]
+    },
+    {
+      "caseNumber": 68,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 82,
+          "retained": 74,
+          "attempts": 163,
+          "successes": 157
+        },
+        {
+          "active": 72,
+          "retained": 65,
+          "attempts": 86,
+          "successes": 80
+        },
+        {
+          "active": 63,
+          "retained": 55,
+          "attempts": 120,
+          "successes": 112
+        },
+        {
+          "active": 50,
+          "retained": 41,
+          "attempts": 82,
+          "successes": 81
+        },
+        {
+          "active": 44,
+          "retained": 34,
+          "attempts": 66,
+          "successes": 60
+        },
+        {
+          "active": 41,
+          "retained": 36,
+          "attempts": 55,
+          "successes": 53
+        },
+        {
+          "active": 38,
+          "retained": 27,
+          "attempts": 54,
+          "successes": 51
+        },
+        {
+          "active": 27,
+          "retained": 23,
+          "attempts": 55,
+          "successes": 47
+        }
+      ]
+    },
+    {
+      "caseNumber": 69,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 122,
+          "retained": 112,
+          "attempts": 331,
+          "successes": 295
+        },
+        {
+          "active": 118,
+          "retained": 104,
+          "attempts": 252,
+          "successes": 226
+        },
+        {
+          "active": 108,
+          "retained": 97,
+          "attempts": 211,
+          "successes": 194
+        },
+        {
+          "active": 99,
+          "retained": 90,
+          "attempts": 264,
+          "successes": 253
+        },
+        {
+          "active": 92,
+          "retained": 84,
+          "attempts": 232,
+          "successes": 216
+        },
+        {
+          "active": 87,
+          "retained": 77,
+          "attempts": 179,
+          "successes": 160
+        },
+        {
+          "active": 85,
+          "retained": 74,
+          "attempts": 182,
+          "successes": 165
+        },
+        {
+          "active": 80,
+          "retained": 69,
+          "attempts": 163,
+          "successes": 150
+        }
+      ]
+    },
+    {
+      "caseNumber": 70,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 111,
+          "retained": 100,
+          "attempts": 436,
+          "successes": 389
+        },
+        {
+          "active": 106,
+          "retained": 95,
+          "attempts": 475,
+          "successes": 425
+        },
+        {
+          "active": 106,
+          "retained": 92,
+          "attempts": 463,
+          "successes": 424
+        },
+        {
+          "active": 107,
+          "retained": 95,
+          "attempts": 436,
+          "successes": 370
+        },
+        {
+          "active": 107,
+          "retained": 94,
+          "attempts": 497,
+          "successes": 435
+        },
+        {
+          "active": 98,
+          "retained": 86,
+          "attempts": 440,
+          "successes": 394
+        },
+        {
+          "active": 101,
+          "retained": 86,
+          "attempts": 425,
+          "successes": 380
+        },
+        {
+          "active": 105,
+          "retained": 90,
+          "attempts": 438,
+          "successes": 395
+        }
+      ]
+    },
+    {
+      "caseNumber": 71,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 117,
+          "retained": 110,
+          "attempts": 349,
+          "successes": 285
+        },
+        {
+          "active": 103,
+          "retained": 101,
+          "attempts": 363,
+          "successes": 314
+        },
+        {
+          "active": 94,
+          "retained": 90,
+          "attempts": 284,
+          "successes": 244
+        },
+        {
+          "active": 87,
+          "retained": 78,
+          "attempts": 263,
+          "successes": 220
+        },
+        {
+          "active": 86,
+          "retained": 77,
+          "attempts": 334,
+          "successes": 285
+        },
+        {
+          "active": 80,
+          "retained": 76,
+          "attempts": 244,
+          "successes": 206
+        },
+        {
+          "active": 71,
+          "retained": 68,
+          "attempts": 218,
+          "successes": 178
+        },
+        {
+          "active": 52,
+          "retained": 51,
+          "attempts": 154,
+          "successes": 127
+        }
+      ]
+    },
+    {
+      "caseNumber": 72,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 132,
+          "retained": 111,
+          "attempts": 391,
+          "successes": 354
+        },
+        {
+          "active": 127,
+          "retained": 106,
+          "attempts": 341,
+          "successes": 316
+        },
+        {
+          "active": 132,
+          "retained": 109,
+          "attempts": 385,
+          "successes": 354
+        },
+        {
+          "active": 133,
+          "retained": 104,
+          "attempts": 396,
+          "successes": 368
+        },
+        {
+          "active": 147,
+          "retained": 117,
+          "attempts": 404,
+          "successes": 361
+        },
+        {
+          "active": 143,
+          "retained": 121,
+          "attempts": 376,
+          "successes": 338
+        },
+        {
+          "active": 148,
+          "retained": 124,
+          "attempts": 367,
+          "successes": 332
+        },
+        {
+          "active": 144,
+          "retained": 127,
+          "attempts": 315,
+          "successes": 276
+        }
+      ]
+    },
+    {
+      "caseNumber": 73,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 173,
+          "retained": 166,
+          "attempts": 616,
+          "successes": 537
+        },
+        {
+          "active": 175,
+          "retained": 169,
+          "attempts": 607,
+          "successes": 529
+        },
+        {
+          "active": 176,
+          "retained": 170,
+          "attempts": 620,
+          "successes": 538
+        },
+        {
+          "active": 174,
+          "retained": 168,
+          "attempts": 647,
+          "successes": 536
+        },
+        {
+          "active": 178,
+          "retained": 171,
+          "attempts": 653,
+          "successes": 569
+        },
+        {
+          "active": 185,
+          "retained": 176,
+          "attempts": 678,
+          "successes": 582
+        },
+        {
+          "active": 194,
+          "retained": 183,
+          "attempts": 750,
+          "successes": 670
+        },
+        {
+          "active": 195,
+          "retained": 191,
+          "attempts": 720,
+          "successes": 650
+        }
+      ]
+    },
+    {
+      "caseNumber": 74,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 105,
+          "retained": 88,
+          "attempts": 325,
+          "successes": 290
+        },
+        {
+          "active": 108,
+          "retained": 80,
+          "attempts": 373,
+          "successes": 332
+        },
+        {
+          "active": 110,
+          "retained": 87,
+          "attempts": 311,
+          "successes": 289
+        },
+        {
+          "active": 94,
+          "retained": 81,
+          "attempts": 278,
+          "successes": 246
+        },
+        {
+          "active": 78,
+          "retained": 63,
+          "attempts": 230,
+          "successes": 198
+        },
+        {
+          "active": 78,
+          "retained": 59,
+          "attempts": 222,
+          "successes": 198
+        },
+        {
+          "active": 66,
+          "retained": 51,
+          "attempts": 194,
+          "successes": 177
+        },
+        {
+          "active": 67,
+          "retained": 48,
+          "attempts": 180,
+          "successes": 162
+        }
+      ]
+    },
+    {
+      "caseNumber": 75,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 89,
+          "retained": 76,
+          "attempts": 300,
+          "successes": 260
+        },
+        {
+          "active": 84,
+          "retained": 67,
+          "attempts": 331,
+          "successes": 282
+        },
+        {
+          "active": 81,
+          "retained": 67,
+          "attempts": 293,
+          "successes": 247
+        },
+        {
+          "active": 80,
+          "retained": 60,
+          "attempts": 292,
+          "successes": 234
+        },
+        {
+          "active": 90,
+          "retained": 69,
+          "attempts": 336,
+          "successes": 285
+        },
+        {
+          "active": 87,
+          "retained": 74,
+          "attempts": 344,
+          "successes": 294
+        },
+        {
+          "active": 83,
+          "retained": 64,
+          "attempts": 378,
+          "successes": 324
+        },
+        {
+          "active": 77,
+          "retained": 60,
+          "attempts": 327,
+          "successes": 281
+        }
+      ]
+    },
+    {
+      "caseNumber": 76,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 170,
+          "retained": 168,
+          "attempts": 591,
+          "successes": 525
+        },
+        {
+          "active": 169,
+          "retained": 166,
+          "attempts": 571,
+          "successes": 508
+        },
+        {
+          "active": 161,
+          "retained": 157,
+          "attempts": 550,
+          "successes": 490
+        },
+        {
+          "active": 162,
+          "retained": 154,
+          "attempts": 497,
+          "successes": 447
+        },
+        {
+          "active": 171,
+          "retained": 160,
+          "attempts": 660,
+          "successes": 609
+        },
+        {
+          "active": 176,
+          "retained": 168,
+          "attempts": 623,
+          "successes": 554
+        },
+        {
+          "active": 179,
+          "retained": 175,
+          "attempts": 702,
+          "successes": 637
+        },
+        {
+          "active": 182,
+          "retained": 177,
+          "attempts": 736,
+          "successes": 659
+        }
+      ]
+    },
+    {
+      "caseNumber": 77,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 102,
+          "retained": 84,
+          "attempts": 328,
+          "successes": 292
+        },
+        {
+          "active": 104,
+          "retained": 81,
+          "attempts": 307,
+          "successes": 271
+        },
+        {
+          "active": 95,
+          "retained": 78,
+          "attempts": 286,
+          "successes": 234
+        },
+        {
+          "active": 88,
+          "retained": 63,
+          "attempts": 182,
+          "successes": 159
+        },
+        {
+          "active": 76,
+          "retained": 65,
+          "attempts": 208,
+          "successes": 172
+        },
+        {
+          "active": 76,
+          "retained": 52,
+          "attempts": 198,
+          "successes": 174
+        },
+        {
+          "active": 74,
+          "retained": 53,
+          "attempts": 138,
+          "successes": 120
+        },
+        {
+          "active": 68,
+          "retained": 47,
+          "attempts": 173,
+          "successes": 145
+        }
+      ]
+    },
+    {
+      "caseNumber": 78,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 124,
+          "retained": 105,
+          "attempts": 236,
+          "successes": 212
+        },
+        {
+          "active": 116,
+          "retained": 97,
+          "attempts": 239,
+          "successes": 208
+        },
+        {
+          "active": 109,
+          "retained": 86,
+          "attempts": 228,
+          "successes": 206
+        },
+        {
+          "active": 112,
+          "retained": 86,
+          "attempts": 270,
+          "successes": 244
+        },
+        {
+          "active": 128,
+          "retained": 94,
+          "attempts": 252,
+          "successes": 221
+        },
+        {
+          "active": 125,
+          "retained": 105,
+          "attempts": 277,
+          "successes": 236
+        },
+        {
+          "active": 116,
+          "retained": 99,
+          "attempts": 238,
+          "successes": 222
+        },
+        {
+          "active": 114,
+          "retained": 94,
+          "attempts": 245,
+          "successes": 207
+        }
+      ]
+    },
+    {
+      "caseNumber": 79,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 113,
+          "retained": 94,
+          "attempts": 218,
+          "successes": 199
+        },
+        {
+          "active": 110,
+          "retained": 98,
+          "attempts": 257,
+          "successes": 243
+        },
+        {
+          "active": 111,
+          "retained": 90,
+          "attempts": 249,
+          "successes": 234
+        },
+        {
+          "active": 107,
+          "retained": 93,
+          "attempts": 245,
+          "successes": 226
+        },
+        {
+          "active": 108,
+          "retained": 82,
+          "attempts": 214,
+          "successes": 198
+        },
+        {
+          "active": 117,
+          "retained": 97,
+          "attempts": 264,
+          "successes": 251
+        },
+        {
+          "active": 113,
+          "retained": 94,
+          "attempts": 256,
+          "successes": 241
+        },
+        {
+          "active": 101,
+          "retained": 83,
+          "attempts": 247,
+          "successes": 239
+        }
+      ]
+    },
+    {
+      "caseNumber": 80,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 210,
+          "retained": 203,
+          "attempts": 602,
+          "successes": 542
+        },
+        {
+          "active": 203,
+          "retained": 200,
+          "attempts": 613,
+          "successes": 524
+        },
+        {
+          "active": 196,
+          "retained": 194,
+          "attempts": 546,
+          "successes": 472
+        },
+        {
+          "active": 180,
+          "retained": 173,
+          "attempts": 545,
+          "successes": 477
+        },
+        {
+          "active": 168,
+          "retained": 159,
+          "attempts": 446,
+          "successes": 374
+        },
+        {
+          "active": 155,
+          "retained": 141,
+          "attempts": 334,
+          "successes": 287
+        },
+        {
+          "active": 152,
+          "retained": 132,
+          "attempts": 430,
+          "successes": 358
+        },
+        {
+          "active": 152,
+          "retained": 137,
+          "attempts": 386,
+          "successes": 322
+        }
+      ]
+    },
+    {
+      "caseNumber": 81,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 187,
+          "retained": 176,
+          "attempts": 457,
+          "successes": 432
+        },
+        {
+          "active": 181,
+          "retained": 171,
+          "attempts": 427,
+          "successes": 408
+        },
+        {
+          "active": 180,
+          "retained": 170,
+          "attempts": 428,
+          "successes": 408
+        },
+        {
+          "active": 186,
+          "retained": 170,
+          "attempts": 463,
+          "successes": 431
+        },
+        {
+          "active": 180,
+          "retained": 165,
+          "attempts": 383,
+          "successes": 368
+        },
+        {
+          "active": 167,
+          "retained": 159,
+          "attempts": 442,
+          "successes": 417
+        },
+        {
+          "active": 174,
+          "retained": 158,
+          "attempts": 449,
+          "successes": 434
+        },
+        {
+          "active": 181,
+          "retained": 161,
+          "attempts": 434,
+          "successes": 414
+        }
+      ]
+    },
+    {
+      "caseNumber": 82,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 146,
+          "retained": 139,
+          "attempts": 456,
+          "successes": 397
+        },
+        {
+          "active": 135,
+          "retained": 124,
+          "attempts": 364,
+          "successes": 315
+        },
+        {
+          "active": 139,
+          "retained": 121,
+          "attempts": 432,
+          "successes": 384
+        },
+        {
+          "active": 135,
+          "retained": 120,
+          "attempts": 360,
+          "successes": 318
+        },
+        {
+          "active": 135,
+          "retained": 123,
+          "attempts": 339,
+          "successes": 308
+        },
+        {
+          "active": 138,
+          "retained": 123,
+          "attempts": 463,
+          "successes": 403
+        },
+        {
+          "active": 140,
+          "retained": 124,
+          "attempts": 370,
+          "successes": 324
+        },
+        {
+          "active": 151,
+          "retained": 135,
+          "attempts": 516,
+          "successes": 465
+        }
+      ]
+    },
+    {
+      "caseNumber": 83,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 153,
+          "retained": 145,
+          "attempts": 373,
+          "successes": 326
+        },
+        {
+          "active": 155,
+          "retained": 143,
+          "attempts": 395,
+          "successes": 353
+        },
+        {
+          "active": 134,
+          "retained": 127,
+          "attempts": 299,
+          "successes": 273
+        },
+        {
+          "active": 124,
+          "retained": 119,
+          "attempts": 287,
+          "successes": 259
+        },
+        {
+          "active": 116,
+          "retained": 105,
+          "attempts": 276,
+          "successes": 242
+        },
+        {
+          "active": 97,
+          "retained": 90,
+          "attempts": 192,
+          "successes": 157
+        },
+        {
+          "active": 81,
+          "retained": 77,
+          "attempts": 165,
+          "successes": 139
+        },
+        {
+          "active": 75,
+          "retained": 67,
+          "attempts": 162,
+          "successes": 133
+        }
+      ]
+    },
+    {
+      "caseNumber": 84,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 68,
+          "retained": 59,
+          "attempts": 267,
+          "successes": 241
+        },
+        {
+          "active": 63,
+          "retained": 49,
+          "attempts": 207,
+          "successes": 189
+        },
+        {
+          "active": 72,
+          "retained": 52,
+          "attempts": 323,
+          "successes": 289
+        },
+        {
+          "active": 63,
+          "retained": 56,
+          "attempts": 282,
+          "successes": 255
+        },
+        {
+          "active": 62,
+          "retained": 51,
+          "attempts": 236,
+          "successes": 212
+        },
+        {
+          "active": 59,
+          "retained": 48,
+          "attempts": 239,
+          "successes": 215
+        },
+        {
+          "active": 59,
+          "retained": 47,
+          "attempts": 237,
+          "successes": 209
+        },
+        {
+          "active": 58,
+          "retained": 46,
+          "attempts": 276,
+          "successes": 253
+        }
+      ]
+    },
+    {
+      "caseNumber": 85,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 168,
+          "retained": 150,
+          "attempts": 554,
+          "successes": 492
+        },
+        {
+          "active": 167,
+          "retained": 157,
+          "attempts": 561,
+          "successes": 499
+        },
+        {
+          "active": 156,
+          "retained": 149,
+          "attempts": 560,
+          "successes": 510
+        },
+        {
+          "active": 155,
+          "retained": 139,
+          "attempts": 528,
+          "successes": 475
+        },
+        {
+          "active": 159,
+          "retained": 143,
+          "attempts": 529,
+          "successes": 485
+        },
+        {
+          "active": 165,
+          "retained": 144,
+          "attempts": 675,
+          "successes": 621
+        },
+        {
+          "active": 170,
+          "retained": 154,
+          "attempts": 684,
+          "successes": 623
+        },
+        {
+          "active": 175,
+          "retained": 161,
+          "attempts": 716,
+          "successes": 648
+        }
+      ]
+    },
+    {
+      "caseNumber": 86,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 189,
+          "retained": 174,
+          "attempts": 502,
+          "successes": 453
+        },
+        {
+          "active": 164,
+          "retained": 158,
+          "attempts": 481,
+          "successes": 446
+        },
+        {
+          "active": 163,
+          "retained": 150,
+          "attempts": 512,
+          "successes": 475
+        },
+        {
+          "active": 152,
+          "retained": 138,
+          "attempts": 445,
+          "successes": 402
+        },
+        {
+          "active": 149,
+          "retained": 133,
+          "attempts": 415,
+          "successes": 370
+        },
+        {
+          "active": 137,
+          "retained": 125,
+          "attempts": 312,
+          "successes": 274
+        },
+        {
+          "active": 136,
+          "retained": 117,
+          "attempts": 332,
+          "successes": 303
+        },
+        {
+          "active": 138,
+          "retained": 114,
+          "attempts": 349,
+          "successes": 321
+        }
+      ]
+    },
+    {
+      "caseNumber": 87,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 75,
+          "retained": 65,
+          "attempts": 195,
+          "successes": 182
+        },
+        {
+          "active": 71,
+          "retained": 61,
+          "attempts": 168,
+          "successes": 151
+        },
+        {
+          "active": 69,
+          "retained": 61,
+          "attempts": 236,
+          "successes": 221
+        },
+        {
+          "active": 64,
+          "retained": 54,
+          "attempts": 156,
+          "successes": 142
+        },
+        {
+          "active": 63,
+          "retained": 53,
+          "attempts": 170,
+          "successes": 155
+        },
+        {
+          "active": 64,
+          "retained": 51,
+          "attempts": 159,
+          "successes": 146
+        },
+        {
+          "active": 57,
+          "retained": 48,
+          "attempts": 155,
+          "successes": 144
+        },
+        {
+          "active": 66,
+          "retained": 48,
+          "attempts": 212,
+          "successes": 194
+        }
+      ]
+    },
+    {
+      "caseNumber": 88,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 194,
+          "retained": 186,
+          "attempts": 719,
+          "successes": 636
+        },
+        {
+          "active": 191,
+          "retained": 180,
+          "attempts": 758,
+          "successes": 686
+        },
+        {
+          "active": 190,
+          "retained": 182,
+          "attempts": 780,
+          "successes": 699
+        },
+        {
+          "active": 196,
+          "retained": 185,
+          "attempts": 841,
+          "successes": 747
+        },
+        {
+          "active": 202,
+          "retained": 193,
+          "attempts": 774,
+          "successes": 691
+        },
+        {
+          "active": 206,
+          "retained": 198,
+          "attempts": 959,
+          "successes": 859
+        },
+        {
+          "active": 216,
+          "retained": 206,
+          "attempts": 832,
+          "successes": 737
+        },
+        {
+          "active": 226,
+          "retained": 215,
+          "attempts": 1068,
+          "successes": 933
+        }
+      ]
+    },
+    {
+      "caseNumber": 89,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 185,
+          "retained": 184,
+          "attempts": 401,
+          "successes": 334
+        },
+        {
+          "active": 167,
+          "retained": 163,
+          "attempts": 306,
+          "successes": 245
+        },
+        {
+          "active": 159,
+          "retained": 157,
+          "attempts": 204,
+          "successes": 163
+        },
+        {
+          "active": 153,
+          "retained": 148,
+          "attempts": 241,
+          "successes": 199
+        },
+        {
+          "active": 136,
+          "retained": 130,
+          "attempts": 242,
+          "successes": 206
+        },
+        {
+          "active": 116,
+          "retained": 113,
+          "attempts": 190,
+          "successes": 159
+        },
+        {
+          "active": 105,
+          "retained": 100,
+          "attempts": 87,
+          "successes": 71
+        },
+        {
+          "active": 101,
+          "retained": 94,
+          "attempts": 90,
+          "successes": 75
+        }
+      ]
+    },
+    {
+      "caseNumber": 90,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 138,
+          "retained": 117,
+          "attempts": 457,
+          "successes": 422
+        },
+        {
+          "active": 142,
+          "retained": 118,
+          "attempts": 475,
+          "successes": 448
+        },
+        {
+          "active": 133,
+          "retained": 120,
+          "attempts": 494,
+          "successes": 472
+        },
+        {
+          "active": 123,
+          "retained": 105,
+          "attempts": 406,
+          "successes": 385
+        },
+        {
+          "active": 118,
+          "retained": 98,
+          "attempts": 362,
+          "successes": 337
+        },
+        {
+          "active": 121,
+          "retained": 98,
+          "attempts": 372,
+          "successes": 354
+        },
+        {
+          "active": 121,
+          "retained": 107,
+          "attempts": 424,
+          "successes": 406
+        },
+        {
+          "active": 122,
+          "retained": 105,
+          "attempts": 404,
+          "successes": 378
+        }
+      ]
+    },
+    {
+      "caseNumber": 91,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 131,
+          "retained": 118,
+          "attempts": 273,
+          "successes": 245
+        },
+        {
+          "active": 111,
+          "retained": 93,
+          "attempts": 304,
+          "successes": 270
+        },
+        {
+          "active": 104,
+          "retained": 81,
+          "attempts": 282,
+          "successes": 255
+        },
+        {
+          "active": 122,
+          "retained": 89,
+          "attempts": 280,
+          "successes": 250
+        },
+        {
+          "active": 132,
+          "retained": 105,
+          "attempts": 353,
+          "successes": 317
+        },
+        {
+          "active": 122,
+          "retained": 99,
+          "attempts": 304,
+          "successes": 271
+        },
+        {
+          "active": 123,
+          "retained": 94,
+          "attempts": 332,
+          "successes": 291
+        },
+        {
+          "active": 132,
+          "retained": 100,
+          "attempts": 325,
+          "successes": 304
+        }
+      ]
+    },
+    {
+      "caseNumber": 92,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 80,
+          "retained": 63,
+          "attempts": 287,
+          "successes": 270
+        },
+        {
+          "active": 78,
+          "retained": 55,
+          "attempts": 281,
+          "successes": 268
+        },
+        {
+          "active": 81,
+          "retained": 56,
+          "attempts": 266,
+          "successes": 252
+        },
+        {
+          "active": 82,
+          "retained": 53,
+          "attempts": 298,
+          "successes": 275
+        },
+        {
+          "active": 72,
+          "retained": 53,
+          "attempts": 220,
+          "successes": 205
+        },
+        {
+          "active": 70,
+          "retained": 50,
+          "attempts": 235,
+          "successes": 221
+        },
+        {
+          "active": 66,
+          "retained": 46,
+          "attempts": 200,
+          "successes": 190
+        },
+        {
+          "active": 59,
+          "retained": 47,
+          "attempts": 173,
+          "successes": 152
+        }
+      ]
+    },
+    {
+      "caseNumber": 93,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 119,
+          "retained": 102,
+          "attempts": 425,
+          "successes": 389
+        },
+        {
+          "active": 118,
+          "retained": 98,
+          "attempts": 405,
+          "successes": 374
+        },
+        {
+          "active": 122,
+          "retained": 102,
+          "attempts": 470,
+          "successes": 419
+        },
+        {
+          "active": 104,
+          "retained": 91,
+          "attempts": 389,
+          "successes": 349
+        },
+        {
+          "active": 107,
+          "retained": 84,
+          "attempts": 375,
+          "successes": 337
+        },
+        {
+          "active": 108,
+          "retained": 82,
+          "attempts": 366,
+          "successes": 340
+        },
+        {
+          "active": 99,
+          "retained": 82,
+          "attempts": 392,
+          "successes": 360
+        },
+        {
+          "active": 99,
+          "retained": 78,
+          "attempts": 324,
+          "successes": 295
+        }
+      ]
+    },
+    {
+      "caseNumber": 94,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 154,
+          "retained": 142,
+          "attempts": 322,
+          "successes": 285
+        },
+        {
+          "active": 159,
+          "retained": 141,
+          "attempts": 366,
+          "successes": 332
+        },
+        {
+          "active": 152,
+          "retained": 141,
+          "attempts": 304,
+          "successes": 271
+        },
+        {
+          "active": 156,
+          "retained": 141,
+          "attempts": 331,
+          "successes": 308
+        },
+        {
+          "active": 154,
+          "retained": 144,
+          "attempts": 318,
+          "successes": 289
+        },
+        {
+          "active": 164,
+          "retained": 145,
+          "attempts": 396,
+          "successes": 366
+        },
+        {
+          "active": 170,
+          "retained": 152,
+          "attempts": 362,
+          "successes": 337
+        },
+        {
+          "active": 180,
+          "retained": 162,
+          "attempts": 484,
+          "successes": 457
+        }
+      ]
+    },
+    {
+      "caseNumber": 95,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 145,
+          "retained": 138,
+          "attempts": 286,
+          "successes": 253
+        },
+        {
+          "active": 134,
+          "retained": 128,
+          "attempts": 212,
+          "successes": 178
+        },
+        {
+          "active": 110,
+          "retained": 104,
+          "attempts": 188,
+          "successes": 168
+        },
+        {
+          "active": 95,
+          "retained": 91,
+          "attempts": 149,
+          "successes": 134
+        },
+        {
+          "active": 84,
+          "retained": 77,
+          "attempts": 141,
+          "successes": 124
+        },
+        {
+          "active": 65,
+          "retained": 62,
+          "attempts": 82,
+          "successes": 74
+        },
+        {
+          "active": 59,
+          "retained": 53,
+          "attempts": 94,
+          "successes": 83
+        },
+        {
+          "active": 52,
+          "retained": 44,
+          "attempts": 58,
+          "successes": 50
+        }
+      ]
+    },
+    {
+      "caseNumber": 96,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 93,
+          "retained": 73,
+          "attempts": 248,
+          "successes": 223
+        },
+        {
+          "active": 89,
+          "retained": 71,
+          "attempts": 247,
+          "successes": 203
+        },
+        {
+          "active": 90,
+          "retained": 66,
+          "attempts": 269,
+          "successes": 237
+        },
+        {
+          "active": 83,
+          "retained": 71,
+          "attempts": 225,
+          "successes": 193
+        },
+        {
+          "active": 70,
+          "retained": 57,
+          "attempts": 154,
+          "successes": 137
+        },
+        {
+          "active": 62,
+          "retained": 52,
+          "attempts": 149,
+          "successes": 124
+        },
+        {
+          "active": 71,
+          "retained": 46,
+          "attempts": 176,
+          "successes": 151
+        },
+        {
+          "active": 74,
+          "retained": 52,
+          "attempts": 181,
+          "successes": 151
+        }
+      ]
+    },
+    {
+      "caseNumber": 97,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 107,
+          "retained": 78,
+          "attempts": 333,
+          "successes": 311
+        },
+        {
+          "active": 105,
+          "retained": 83,
+          "attempts": 343,
+          "successes": 326
+        },
+        {
+          "active": 120,
+          "retained": 89,
+          "attempts": 422,
+          "successes": 404
+        },
+        {
+          "active": 126,
+          "retained": 105,
+          "attempts": 367,
+          "successes": 343
+        },
+        {
+          "active": 123,
+          "retained": 106,
+          "attempts": 438,
+          "successes": 430
+        },
+        {
+          "active": 122,
+          "retained": 106,
+          "attempts": 449,
+          "successes": 439
+        },
+        {
+          "active": 121,
+          "retained": 99,
+          "attempts": 474,
+          "successes": 470
+        },
+        {
+          "active": 125,
+          "retained": 103,
+          "attempts": 535,
+          "successes": 524
+        }
+      ]
+    },
+    {
+      "caseNumber": 98,
+      "simulated": true,
+      "group": "declining",
+      "weeks": [
+        {
+          "active": 139,
+          "retained": 116,
+          "attempts": 563,
+          "successes": 511
+        },
+        {
+          "active": 137,
+          "retained": 115,
+          "attempts": 585,
+          "successes": 525
+        },
+        {
+          "active": 137,
+          "retained": 115,
+          "attempts": 566,
+          "successes": 519
+        },
+        {
+          "active": 136,
+          "retained": 116,
+          "attempts": 549,
+          "successes": 495
+        },
+        {
+          "active": 133,
+          "retained": 107,
+          "attempts": 528,
+          "successes": 482
+        },
+        {
+          "active": 116,
+          "retained": 102,
+          "attempts": 408,
+          "successes": 363
+        },
+        {
+          "active": 108,
+          "retained": 90,
+          "attempts": 403,
+          "successes": 360
+        },
+        {
+          "active": 101,
+          "retained": 87,
+          "attempts": 362,
+          "successes": 325
+        }
+      ]
+    },
+    {
+      "caseNumber": 99,
+      "simulated": true,
+      "group": "stable",
+      "weeks": [
+        {
+          "active": 93,
+          "retained": 73,
+          "attempts": 325,
+          "successes": 293
+        },
+        {
+          "active": 87,
+          "retained": 65,
+          "attempts": 313,
+          "successes": 279
+        },
+        {
+          "active": 94,
+          "retained": 69,
+          "attempts": 329,
+          "successes": 295
+        },
+        {
+          "active": 95,
+          "retained": 77,
+          "attempts": 293,
+          "successes": 255
+        },
+        {
+          "active": 95,
+          "retained": 78,
+          "attempts": 365,
+          "successes": 327
+        },
+        {
+          "active": 93,
+          "retained": 71,
+          "attempts": 337,
+          "successes": 292
+        },
+        {
+          "active": 97,
+          "retained": 76,
+          "attempts": 303,
+          "successes": 279
+        },
+        {
+          "active": 95,
+          "retained": 73,
+          "attempts": 287,
+          "successes": 258
+        }
+      ]
+    },
+    {
+      "caseNumber": 100,
+      "simulated": true,
+      "group": "improving",
+      "weeks": [
+        {
+          "active": 147,
+          "retained": 119,
+          "attempts": 430,
+          "successes": 398
+        },
+        {
+          "active": 142,
+          "retained": 122,
+          "attempts": 454,
+          "successes": 420
+        },
+        {
+          "active": 135,
+          "retained": 118,
+          "attempts": 454,
+          "successes": 435
+        },
+        {
+          "active": 134,
+          "retained": 115,
+          "attempts": 472,
+          "successes": 450
+        },
+        {
+          "active": 142,
+          "retained": 121,
+          "attempts": 473,
+          "successes": 439
+        },
+        {
+          "active": 148,
+          "retained": 128,
+          "attempts": 542,
+          "successes": 516
+        },
+        {
+          "active": 152,
+          "retained": 135,
+          "attempts": 484,
+          "successes": 460
+        },
+        {
+          "active": 159,
+          "retained": 139,
+          "attempts": 538,
+          "successes": 509
+        }
+      ]
+    }
+  ]
+}

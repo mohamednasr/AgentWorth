@@ -1,0 +1,4406 @@
+{
+  "simulated": true,
+  "seed": 20261212,
+  "cases": [
+    {
+      "caseNumber": 1,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 767,
+          "successes": 714
+        },
+        {
+          "active": 192,
+          "retained": 192,
+          "attempts": 619,
+          "successes": 565
+        },
+        {
+          "active": 174,
+          "retained": 163,
+          "attempts": 540,
+          "successes": 505
+        },
+        {
+          "active": 145,
+          "retained": 132,
+          "attempts": 494,
+          "successes": 455
+        },
+        {
+          "active": 125,
+          "retained": 112,
+          "attempts": 414,
+          "successes": 381
+        },
+        {
+          "active": 123,
+          "retained": 98,
+          "attempts": 378,
+          "successes": 352
+        }
+      ]
+    },
+    {
+      "caseNumber": 2,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 687,
+          "successes": 591
+        },
+        {
+          "active": 235,
+          "retained": 235,
+          "attempts": 709,
+          "successes": 629
+        },
+        {
+          "active": 223,
+          "retained": 220,
+          "attempts": 669,
+          "successes": 572
+        },
+        {
+          "active": 215,
+          "retained": 213,
+          "attempts": 608,
+          "successes": 536
+        },
+        {
+          "active": 201,
+          "retained": 198,
+          "attempts": 528,
+          "successes": 472
+        },
+        {
+          "active": 196,
+          "retained": 190,
+          "attempts": 589,
+          "successes": 525
+        }
+      ]
+    },
+    {
+      "caseNumber": 3,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 1025,
+          "successes": 936
+        },
+        {
+          "active": 202,
+          "retained": 202,
+          "attempts": 841,
+          "successes": 782
+        },
+        {
+          "active": 183,
+          "retained": 176,
+          "attempts": 808,
+          "successes": 722
+        },
+        {
+          "active": 143,
+          "retained": 137,
+          "attempts": 567,
+          "successes": 520
+        },
+        {
+          "active": 131,
+          "retained": 117,
+          "attempts": 506,
+          "successes": 442
+        },
+        {
+          "active": 112,
+          "retained": 95,
+          "attempts": 467,
+          "successes": 411
+        }
+      ]
+    },
+    {
+      "caseNumber": 4,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 568,
+          "successes": 540
+        },
+        {
+          "active": 208,
+          "retained": 208,
+          "attempts": 538,
+          "successes": 511
+        },
+        {
+          "active": 180,
+          "retained": 174,
+          "attempts": 456,
+          "successes": 436
+        },
+        {
+          "active": 154,
+          "retained": 145,
+          "attempts": 381,
+          "successes": 358
+        },
+        {
+          "active": 119,
+          "retained": 110,
+          "attempts": 308,
+          "successes": 294
+        },
+        {
+          "active": 100,
+          "retained": 90,
+          "attempts": 287,
+          "successes": 273
+        }
+      ]
+    },
+    {
+      "caseNumber": 5,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 597,
+          "successes": 570
+        },
+        {
+          "active": 195,
+          "retained": 195,
+          "attempts": 554,
+          "successes": 522
+        },
+        {
+          "active": 152,
+          "retained": 145,
+          "attempts": 356,
+          "successes": 337
+        },
+        {
+          "active": 124,
+          "retained": 115,
+          "attempts": 289,
+          "successes": 268
+        },
+        {
+          "active": 101,
+          "retained": 90,
+          "attempts": 261,
+          "successes": 255
+        },
+        {
+          "active": 102,
+          "retained": 81,
+          "attempts": 225,
+          "successes": 212
+        }
+      ]
+    },
+    {
+      "caseNumber": 6,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 937,
+          "successes": 820
+        },
+        {
+          "active": 229,
+          "retained": 229,
+          "attempts": 884,
+          "successes": 789
+        },
+        {
+          "active": 216,
+          "retained": 215,
+          "attempts": 797,
+          "successes": 724
+        },
+        {
+          "active": 205,
+          "retained": 200,
+          "attempts": 775,
+          "successes": 715
+        },
+        {
+          "active": 201,
+          "retained": 193,
+          "attempts": 804,
+          "successes": 740
+        },
+        {
+          "active": 185,
+          "retained": 178,
+          "attempts": 682,
+          "successes": 610
+        }
+      ]
+    },
+    {
+      "caseNumber": 7,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 747,
+          "successes": 685
+        },
+        {
+          "active": 203,
+          "retained": 203,
+          "attempts": 597,
+          "successes": 530
+        },
+        {
+          "active": 190,
+          "retained": 182,
+          "attempts": 468,
+          "successes": 426
+        },
+        {
+          "active": 162,
+          "retained": 157,
+          "attempts": 435,
+          "successes": 402
+        },
+        {
+          "active": 161,
+          "retained": 143,
+          "attempts": 435,
+          "successes": 392
+        },
+        {
+          "active": 151,
+          "retained": 142,
+          "attempts": 386,
+          "successes": 337
+        }
+      ]
+    },
+    {
+      "caseNumber": 8,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 711,
+          "successes": 656
+        },
+        {
+          "active": 207,
+          "retained": 207,
+          "attempts": 654,
+          "successes": 594
+        },
+        {
+          "active": 186,
+          "retained": 177,
+          "attempts": 585,
+          "successes": 537
+        },
+        {
+          "active": 171,
+          "retained": 162,
+          "attempts": 609,
+          "successes": 561
+        },
+        {
+          "active": 160,
+          "retained": 148,
+          "attempts": 529,
+          "successes": 495
+        },
+        {
+          "active": 154,
+          "retained": 141,
+          "attempts": 483,
+          "successes": 441
+        }
+      ]
+    },
+    {
+      "caseNumber": 9,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 791,
+          "successes": 691
+        },
+        {
+          "active": 200,
+          "retained": 200,
+          "attempts": 519,
+          "successes": 459
+        },
+        {
+          "active": 164,
+          "retained": 153,
+          "attempts": 474,
+          "successes": 411
+        },
+        {
+          "active": 146,
+          "retained": 133,
+          "attempts": 452,
+          "successes": 410
+        },
+        {
+          "active": 138,
+          "retained": 120,
+          "attempts": 407,
+          "successes": 370
+        },
+        {
+          "active": 128,
+          "retained": 107,
+          "attempts": 399,
+          "successes": 346
+        }
+      ]
+    },
+    {
+      "caseNumber": 10,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 813,
+          "successes": 722
+        },
+        {
+          "active": 207,
+          "retained": 207,
+          "attempts": 688,
+          "successes": 589
+        },
+        {
+          "active": 171,
+          "retained": 162,
+          "attempts": 565,
+          "successes": 482
+        },
+        {
+          "active": 145,
+          "retained": 132,
+          "attempts": 509,
+          "successes": 420
+        },
+        {
+          "active": 121,
+          "retained": 110,
+          "attempts": 395,
+          "successes": 319
+        },
+        {
+          "active": 122,
+          "retained": 104,
+          "attempts": 417,
+          "successes": 356
+        }
+      ]
+    },
+    {
+      "caseNumber": 11,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 1043,
+          "successes": 935
+        },
+        {
+          "active": 191,
+          "retained": 191,
+          "attempts": 747,
+          "successes": 683
+        },
+        {
+          "active": 150,
+          "retained": 144,
+          "attempts": 616,
+          "successes": 569
+        },
+        {
+          "active": 137,
+          "retained": 130,
+          "attempts": 563,
+          "successes": 506
+        },
+        {
+          "active": 108,
+          "retained": 100,
+          "attempts": 471,
+          "successes": 439
+        },
+        {
+          "active": 84,
+          "retained": 78,
+          "attempts": 357,
+          "successes": 325
+        }
+      ]
+    },
+    {
+      "caseNumber": 12,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 695,
+          "successes": 625
+        },
+        {
+          "active": 233,
+          "retained": 233,
+          "attempts": 679,
+          "successes": 600
+        },
+        {
+          "active": 221,
+          "retained": 219,
+          "attempts": 616,
+          "successes": 547
+        },
+        {
+          "active": 204,
+          "retained": 201,
+          "attempts": 590,
+          "successes": 528
+        },
+        {
+          "active": 199,
+          "retained": 196,
+          "attempts": 636,
+          "successes": 557
+        },
+        {
+          "active": 198,
+          "retained": 191,
+          "attempts": 540,
+          "successes": 486
+        }
+      ]
+    },
+    {
+      "caseNumber": 13,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 883,
+          "successes": 809
+        },
+        {
+          "active": 213,
+          "retained": 213,
+          "attempts": 696,
+          "successes": 628
+        },
+        {
+          "active": 195,
+          "retained": 190,
+          "attempts": 606,
+          "successes": 541
+        },
+        {
+          "active": 187,
+          "retained": 178,
+          "attempts": 580,
+          "successes": 515
+        },
+        {
+          "active": 174,
+          "retained": 163,
+          "attempts": 544,
+          "successes": 474
+        },
+        {
+          "active": 153,
+          "retained": 146,
+          "attempts": 547,
+          "successes": 504
+        }
+      ]
+    },
+    {
+      "caseNumber": 14,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 714,
+          "successes": 608
+        },
+        {
+          "active": 217,
+          "retained": 217,
+          "attempts": 643,
+          "successes": 546
+        },
+        {
+          "active": 203,
+          "retained": 199,
+          "attempts": 530,
+          "successes": 433
+        },
+        {
+          "active": 179,
+          "retained": 176,
+          "attempts": 515,
+          "successes": 436
+        },
+        {
+          "active": 160,
+          "retained": 160,
+          "attempts": 470,
+          "successes": 390
+        },
+        {
+          "active": 144,
+          "retained": 142,
+          "attempts": 441,
+          "successes": 383
+        }
+      ]
+    },
+    {
+      "caseNumber": 15,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 987,
+          "successes": 898
+        },
+        {
+          "active": 223,
+          "retained": 223,
+          "attempts": 835,
+          "successes": 749
+        },
+        {
+          "active": 205,
+          "retained": 199,
+          "attempts": 872,
+          "successes": 781
+        },
+        {
+          "active": 191,
+          "retained": 188,
+          "attempts": 851,
+          "successes": 771
+        },
+        {
+          "active": 178,
+          "retained": 175,
+          "attempts": 638,
+          "successes": 567
+        },
+        {
+          "active": 162,
+          "retained": 158,
+          "attempts": 703,
+          "successes": 637
+        }
+      ]
+    },
+    {
+      "caseNumber": 16,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 655,
+          "successes": 613
+        },
+        {
+          "active": 213,
+          "retained": 213,
+          "attempts": 558,
+          "successes": 501
+        },
+        {
+          "active": 172,
+          "retained": 167,
+          "attempts": 408,
+          "successes": 371
+        },
+        {
+          "active": 144,
+          "retained": 134,
+          "attempts": 349,
+          "successes": 319
+        },
+        {
+          "active": 126,
+          "retained": 117,
+          "attempts": 278,
+          "successes": 252
+        },
+        {
+          "active": 122,
+          "retained": 108,
+          "attempts": 278,
+          "successes": 250
+        }
+      ]
+    },
+    {
+      "caseNumber": 17,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 504,
+          "successes": 450
+        },
+        {
+          "active": 230,
+          "retained": 230,
+          "attempts": 503,
+          "successes": 446
+        },
+        {
+          "active": 215,
+          "retained": 214,
+          "attempts": 426,
+          "successes": 388
+        },
+        {
+          "active": 200,
+          "retained": 198,
+          "attempts": 431,
+          "successes": 386
+        },
+        {
+          "active": 182,
+          "retained": 180,
+          "attempts": 339,
+          "successes": 303
+        },
+        {
+          "active": 170,
+          "retained": 167,
+          "attempts": 365,
+          "successes": 333
+        }
+      ]
+    },
+    {
+      "caseNumber": 18,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 658,
+          "successes": 617
+        },
+        {
+          "active": 198,
+          "retained": 198,
+          "attempts": 502,
+          "successes": 463
+        },
+        {
+          "active": 169,
+          "retained": 158,
+          "attempts": 509,
+          "successes": 477
+        },
+        {
+          "active": 153,
+          "retained": 140,
+          "attempts": 431,
+          "successes": 402
+        },
+        {
+          "active": 146,
+          "retained": 132,
+          "attempts": 420,
+          "successes": 389
+        },
+        {
+          "active": 151,
+          "retained": 133,
+          "attempts": 441,
+          "successes": 401
+        }
+      ]
+    },
+    {
+      "caseNumber": 19,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 759,
+          "successes": 653
+        },
+        {
+          "active": 185,
+          "retained": 185,
+          "attempts": 679,
+          "successes": 602
+        },
+        {
+          "active": 147,
+          "retained": 139,
+          "attempts": 506,
+          "successes": 424
+        },
+        {
+          "active": 133,
+          "retained": 118,
+          "attempts": 431,
+          "successes": 368
+        },
+        {
+          "active": 109,
+          "retained": 104,
+          "attempts": 362,
+          "successes": 313
+        },
+        {
+          "active": 103,
+          "retained": 92,
+          "attempts": 384,
+          "successes": 335
+        }
+      ]
+    },
+    {
+      "caseNumber": 20,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 1012,
+          "successes": 869
+        },
+        {
+          "active": 202,
+          "retained": 202,
+          "attempts": 761,
+          "successes": 661
+        },
+        {
+          "active": 154,
+          "retained": 151,
+          "attempts": 509,
+          "successes": 432
+        },
+        {
+          "active": 125,
+          "retained": 119,
+          "attempts": 477,
+          "successes": 407
+        },
+        {
+          "active": 104,
+          "retained": 95,
+          "attempts": 352,
+          "successes": 296
+        },
+        {
+          "active": 96,
+          "retained": 84,
+          "attempts": 367,
+          "successes": 322
+        }
+      ]
+    },
+    {
+      "caseNumber": 21,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 561,
+          "successes": 507
+        },
+        {
+          "active": 227,
+          "retained": 227,
+          "attempts": 559,
+          "successes": 498
+        },
+        {
+          "active": 214,
+          "retained": 213,
+          "attempts": 480,
+          "successes": 420
+        },
+        {
+          "active": 206,
+          "retained": 206,
+          "attempts": 488,
+          "successes": 440
+        },
+        {
+          "active": 187,
+          "retained": 183,
+          "attempts": 487,
+          "successes": 433
+        },
+        {
+          "active": 185,
+          "retained": 180,
+          "attempts": 449,
+          "successes": 398
+        }
+      ]
+    },
+    {
+      "caseNumber": 22,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 881,
+          "successes": 768
+        },
+        {
+          "active": 187,
+          "retained": 187,
+          "attempts": 666,
+          "successes": 576
+        },
+        {
+          "active": 154,
+          "retained": 141,
+          "attempts": 547,
+          "successes": 470
+        },
+        {
+          "active": 141,
+          "retained": 117,
+          "attempts": 503,
+          "successes": 424
+        },
+        {
+          "active": 136,
+          "retained": 110,
+          "attempts": 417,
+          "successes": 359
+        },
+        {
+          "active": 121,
+          "retained": 96,
+          "attempts": 426,
+          "successes": 372
+        }
+      ]
+    },
+    {
+      "caseNumber": 23,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 576,
+          "successes": 499
+        },
+        {
+          "active": 209,
+          "retained": 209,
+          "attempts": 502,
+          "successes": 444
+        },
+        {
+          "active": 187,
+          "retained": 183,
+          "attempts": 536,
+          "successes": 472
+        },
+        {
+          "active": 156,
+          "retained": 149,
+          "attempts": 408,
+          "successes": 370
+        },
+        {
+          "active": 149,
+          "retained": 142,
+          "attempts": 368,
+          "successes": 322
+        },
+        {
+          "active": 142,
+          "retained": 128,
+          "attempts": 387,
+          "successes": 335
+        }
+      ]
+    },
+    {
+      "caseNumber": 24,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 901,
+          "successes": 818
+        },
+        {
+          "active": 205,
+          "retained": 205,
+          "attempts": 741,
+          "successes": 665
+        },
+        {
+          "active": 163,
+          "retained": 160,
+          "attempts": 644,
+          "successes": 558
+        },
+        {
+          "active": 140,
+          "retained": 124,
+          "attempts": 531,
+          "successes": 499
+        },
+        {
+          "active": 120,
+          "retained": 113,
+          "attempts": 461,
+          "successes": 418
+        },
+        {
+          "active": 113,
+          "retained": 97,
+          "attempts": 429,
+          "successes": 393
+        }
+      ]
+    },
+    {
+      "caseNumber": 25,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 847,
+          "successes": 805
+        },
+        {
+          "active": 207,
+          "retained": 207,
+          "attempts": 758,
+          "successes": 727
+        },
+        {
+          "active": 183,
+          "retained": 174,
+          "attempts": 631,
+          "successes": 604
+        },
+        {
+          "active": 164,
+          "retained": 155,
+          "attempts": 505,
+          "successes": 483
+        },
+        {
+          "active": 146,
+          "retained": 133,
+          "attempts": 530,
+          "successes": 509
+        },
+        {
+          "active": 148,
+          "retained": 130,
+          "attempts": 435,
+          "successes": 416
+        }
+      ]
+    },
+    {
+      "caseNumber": 26,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 850,
+          "successes": 733
+        },
+        {
+          "active": 200,
+          "retained": 200,
+          "attempts": 637,
+          "successes": 565
+        },
+        {
+          "active": 176,
+          "retained": 168,
+          "attempts": 626,
+          "successes": 542
+        },
+        {
+          "active": 148,
+          "retained": 132,
+          "attempts": 516,
+          "successes": 440
+        },
+        {
+          "active": 138,
+          "retained": 121,
+          "attempts": 474,
+          "successes": 407
+        },
+        {
+          "active": 134,
+          "retained": 122,
+          "attempts": 476,
+          "successes": 421
+        }
+      ]
+    },
+    {
+      "caseNumber": 27,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 777,
+          "successes": 698
+        },
+        {
+          "active": 202,
+          "retained": 202,
+          "attempts": 643,
+          "successes": 577
+        },
+        {
+          "active": 181,
+          "retained": 168,
+          "attempts": 601,
+          "successes": 530
+        },
+        {
+          "active": 146,
+          "retained": 128,
+          "attempts": 489,
+          "successes": 450
+        },
+        {
+          "active": 133,
+          "retained": 120,
+          "attempts": 448,
+          "successes": 421
+        },
+        {
+          "active": 120,
+          "retained": 98,
+          "attempts": 379,
+          "successes": 342
+        }
+      ]
+    },
+    {
+      "caseNumber": 28,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 982,
+          "successes": 915
+        },
+        {
+          "active": 227,
+          "retained": 227,
+          "attempts": 900,
+          "successes": 846
+        },
+        {
+          "active": 208,
+          "retained": 203,
+          "attempts": 719,
+          "successes": 669
+        },
+        {
+          "active": 185,
+          "retained": 181,
+          "attempts": 594,
+          "successes": 559
+        },
+        {
+          "active": 173,
+          "retained": 170,
+          "attempts": 532,
+          "successes": 497
+        },
+        {
+          "active": 160,
+          "retained": 157,
+          "attempts": 627,
+          "successes": 586
+        }
+      ]
+    },
+    {
+      "caseNumber": 29,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 991,
+          "successes": 854
+        },
+        {
+          "active": 210,
+          "retained": 210,
+          "attempts": 750,
+          "successes": 621
+        },
+        {
+          "active": 194,
+          "retained": 188,
+          "attempts": 734,
+          "successes": 637
+        },
+        {
+          "active": 159,
+          "retained": 155,
+          "attempts": 588,
+          "successes": 492
+        },
+        {
+          "active": 147,
+          "retained": 140,
+          "attempts": 517,
+          "successes": 424
+        },
+        {
+          "active": 125,
+          "retained": 117,
+          "attempts": 441,
+          "successes": 388
+        }
+      ]
+    },
+    {
+      "caseNumber": 30,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 513,
+          "successes": 453
+        },
+        {
+          "active": 224,
+          "retained": 224,
+          "attempts": 433,
+          "successes": 370
+        },
+        {
+          "active": 192,
+          "retained": 190,
+          "attempts": 340,
+          "successes": 310
+        },
+        {
+          "active": 180,
+          "retained": 171,
+          "attempts": 335,
+          "successes": 307
+        },
+        {
+          "active": 162,
+          "retained": 153,
+          "attempts": 287,
+          "successes": 259
+        },
+        {
+          "active": 150,
+          "retained": 137,
+          "attempts": 279,
+          "successes": 249
+        }
+      ]
+    },
+    {
+      "caseNumber": 31,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 857,
+          "successes": 764
+        },
+        {
+          "active": 205,
+          "retained": 205,
+          "attempts": 641,
+          "successes": 577
+        },
+        {
+          "active": 171,
+          "retained": 163,
+          "attempts": 656,
+          "successes": 583
+        },
+        {
+          "active": 146,
+          "retained": 134,
+          "attempts": 523,
+          "successes": 455
+        },
+        {
+          "active": 141,
+          "retained": 119,
+          "attempts": 537,
+          "successes": 489
+        },
+        {
+          "active": 138,
+          "retained": 119,
+          "attempts": 517,
+          "successes": 456
+        }
+      ]
+    },
+    {
+      "caseNumber": 32,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 687,
+          "successes": 622
+        },
+        {
+          "active": 212,
+          "retained": 212,
+          "attempts": 507,
+          "successes": 450
+        },
+        {
+          "active": 180,
+          "retained": 180,
+          "attempts": 435,
+          "successes": 390
+        },
+        {
+          "active": 151,
+          "retained": 143,
+          "attempts": 377,
+          "successes": 335
+        },
+        {
+          "active": 134,
+          "retained": 129,
+          "attempts": 313,
+          "successes": 282
+        },
+        {
+          "active": 113,
+          "retained": 109,
+          "attempts": 270,
+          "successes": 244
+        }
+      ]
+    },
+    {
+      "caseNumber": 33,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 574,
+          "successes": 501
+        },
+        {
+          "active": 220,
+          "retained": 220,
+          "attempts": 539,
+          "successes": 458
+        },
+        {
+          "active": 194,
+          "retained": 191,
+          "attempts": 538,
+          "successes": 451
+        },
+        {
+          "active": 180,
+          "retained": 177,
+          "attempts": 434,
+          "successes": 364
+        },
+        {
+          "active": 153,
+          "retained": 149,
+          "attempts": 399,
+          "successes": 348
+        },
+        {
+          "active": 138,
+          "retained": 134,
+          "attempts": 395,
+          "successes": 345
+        }
+      ]
+    },
+    {
+      "caseNumber": 34,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 530,
+          "successes": 506
+        },
+        {
+          "active": 209,
+          "retained": 209,
+          "attempts": 585,
+          "successes": 557
+        },
+        {
+          "active": 174,
+          "retained": 164,
+          "attempts": 417,
+          "successes": 401
+        },
+        {
+          "active": 157,
+          "retained": 143,
+          "attempts": 384,
+          "successes": 369
+        },
+        {
+          "active": 162,
+          "retained": 141,
+          "attempts": 429,
+          "successes": 395
+        },
+        {
+          "active": 157,
+          "retained": 140,
+          "attempts": 372,
+          "successes": 356
+        }
+      ]
+    },
+    {
+      "caseNumber": 35,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 1066,
+          "successes": 992
+        },
+        {
+          "active": 194,
+          "retained": 194,
+          "attempts": 840,
+          "successes": 779
+        },
+        {
+          "active": 148,
+          "retained": 142,
+          "attempts": 629,
+          "successes": 581
+        },
+        {
+          "active": 124,
+          "retained": 114,
+          "attempts": 503,
+          "successes": 469
+        },
+        {
+          "active": 99,
+          "retained": 98,
+          "attempts": 370,
+          "successes": 341
+        },
+        {
+          "active": 85,
+          "retained": 71,
+          "attempts": 328,
+          "successes": 300
+        }
+      ]
+    },
+    {
+      "caseNumber": 36,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 794,
+          "successes": 694
+        },
+        {
+          "active": 214,
+          "retained": 214,
+          "attempts": 712,
+          "successes": 607
+        },
+        {
+          "active": 187,
+          "retained": 181,
+          "attempts": 638,
+          "successes": 541
+        },
+        {
+          "active": 182,
+          "retained": 169,
+          "attempts": 611,
+          "successes": 521
+        },
+        {
+          "active": 174,
+          "retained": 161,
+          "attempts": 621,
+          "successes": 537
+        },
+        {
+          "active": 164,
+          "retained": 154,
+          "attempts": 535,
+          "successes": 454
+        }
+      ]
+    },
+    {
+      "caseNumber": 37,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 882,
+          "successes": 763
+        },
+        {
+          "active": 237,
+          "retained": 237,
+          "attempts": 841,
+          "successes": 723
+        },
+        {
+          "active": 230,
+          "retained": 226,
+          "attempts": 803,
+          "successes": 675
+        },
+        {
+          "active": 221,
+          "retained": 214,
+          "attempts": 803,
+          "successes": 694
+        },
+        {
+          "active": 208,
+          "retained": 204,
+          "attempts": 773,
+          "successes": 684
+        },
+        {
+          "active": 205,
+          "retained": 198,
+          "attempts": 718,
+          "successes": 626
+        }
+      ]
+    },
+    {
+      "caseNumber": 38,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 518,
+          "successes": 447
+        },
+        {
+          "active": 207,
+          "retained": 207,
+          "attempts": 428,
+          "successes": 381
+        },
+        {
+          "active": 167,
+          "retained": 164,
+          "attempts": 307,
+          "successes": 280
+        },
+        {
+          "active": 137,
+          "retained": 135,
+          "attempts": 309,
+          "successes": 274
+        },
+        {
+          "active": 130,
+          "retained": 117,
+          "attempts": 282,
+          "successes": 257
+        },
+        {
+          "active": 100,
+          "retained": 93,
+          "attempts": 183,
+          "successes": 168
+        }
+      ]
+    },
+    {
+      "caseNumber": 39,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 949,
+          "successes": 826
+        },
+        {
+          "active": 214,
+          "retained": 214,
+          "attempts": 915,
+          "successes": 809
+        },
+        {
+          "active": 189,
+          "retained": 187,
+          "attempts": 795,
+          "successes": 698
+        },
+        {
+          "active": 160,
+          "retained": 159,
+          "attempts": 644,
+          "successes": 565
+        },
+        {
+          "active": 133,
+          "retained": 127,
+          "attempts": 485,
+          "successes": 440
+        },
+        {
+          "active": 122,
+          "retained": 112,
+          "attempts": 537,
+          "successes": 486
+        }
+      ]
+    },
+    {
+      "caseNumber": 40,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 892,
+          "successes": 832
+        },
+        {
+          "active": 201,
+          "retained": 201,
+          "attempts": 793,
+          "successes": 759
+        },
+        {
+          "active": 164,
+          "retained": 156,
+          "attempts": 670,
+          "successes": 632
+        },
+        {
+          "active": 147,
+          "retained": 140,
+          "attempts": 562,
+          "successes": 528
+        },
+        {
+          "active": 142,
+          "retained": 126,
+          "attempts": 598,
+          "successes": 557
+        },
+        {
+          "active": 122,
+          "retained": 115,
+          "attempts": 459,
+          "successes": 426
+        }
+      ]
+    },
+    {
+      "caseNumber": 41,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 536,
+          "successes": 466
+        },
+        {
+          "active": 222,
+          "retained": 222,
+          "attempts": 499,
+          "successes": 431
+        },
+        {
+          "active": 206,
+          "retained": 204,
+          "attempts": 460,
+          "successes": 407
+        },
+        {
+          "active": 174,
+          "retained": 173,
+          "attempts": 355,
+          "successes": 321
+        },
+        {
+          "active": 158,
+          "retained": 155,
+          "attempts": 343,
+          "successes": 301
+        },
+        {
+          "active": 143,
+          "retained": 139,
+          "attempts": 314,
+          "successes": 280
+        }
+      ]
+    },
+    {
+      "caseNumber": 42,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 743,
+          "successes": 620
+        },
+        {
+          "active": 196,
+          "retained": 196,
+          "attempts": 546,
+          "successes": 473
+        },
+        {
+          "active": 150,
+          "retained": 148,
+          "attempts": 433,
+          "successes": 386
+        },
+        {
+          "active": 110,
+          "retained": 107,
+          "attempts": 344,
+          "successes": 277
+        },
+        {
+          "active": 89,
+          "retained": 81,
+          "attempts": 291,
+          "successes": 242
+        },
+        {
+          "active": 79,
+          "retained": 72,
+          "attempts": 261,
+          "successes": 225
+        }
+      ]
+    },
+    {
+      "caseNumber": 43,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 702,
+          "successes": 643
+        },
+        {
+          "active": 232,
+          "retained": 232,
+          "attempts": 575,
+          "successes": 528
+        },
+        {
+          "active": 198,
+          "retained": 196,
+          "attempts": 519,
+          "successes": 478
+        },
+        {
+          "active": 188,
+          "retained": 182,
+          "attempts": 497,
+          "successes": 469
+        },
+        {
+          "active": 174,
+          "retained": 170,
+          "attempts": 400,
+          "successes": 366
+        },
+        {
+          "active": 165,
+          "retained": 160,
+          "attempts": 397,
+          "successes": 379
+        }
+      ]
+    },
+    {
+      "caseNumber": 44,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 904,
+          "successes": 792
+        },
+        {
+          "active": 194,
+          "retained": 194,
+          "attempts": 635,
+          "successes": 572
+        },
+        {
+          "active": 170,
+          "retained": 163,
+          "attempts": 569,
+          "successes": 516
+        },
+        {
+          "active": 142,
+          "retained": 134,
+          "attempts": 467,
+          "successes": 411
+        },
+        {
+          "active": 131,
+          "retained": 117,
+          "attempts": 462,
+          "successes": 421
+        },
+        {
+          "active": 127,
+          "retained": 109,
+          "attempts": 399,
+          "successes": 371
+        }
+      ]
+    },
+    {
+      "caseNumber": 45,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 751,
+          "successes": 708
+        },
+        {
+          "active": 189,
+          "retained": 189,
+          "attempts": 624,
+          "successes": 604
+        },
+        {
+          "active": 152,
+          "retained": 140,
+          "attempts": 497,
+          "successes": 464
+        },
+        {
+          "active": 150,
+          "retained": 126,
+          "attempts": 496,
+          "successes": 470
+        },
+        {
+          "active": 125,
+          "retained": 108,
+          "attempts": 381,
+          "successes": 356
+        },
+        {
+          "active": 117,
+          "retained": 92,
+          "attempts": 344,
+          "successes": 331
+        }
+      ]
+    },
+    {
+      "caseNumber": 46,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 838,
+          "successes": 783
+        },
+        {
+          "active": 218,
+          "retained": 218,
+          "attempts": 693,
+          "successes": 642
+        },
+        {
+          "active": 194,
+          "retained": 193,
+          "attempts": 714,
+          "successes": 673
+        },
+        {
+          "active": 180,
+          "retained": 177,
+          "attempts": 576,
+          "successes": 539
+        },
+        {
+          "active": 161,
+          "retained": 160,
+          "attempts": 529,
+          "successes": 490
+        },
+        {
+          "active": 148,
+          "retained": 145,
+          "attempts": 585,
+          "successes": 531
+        }
+      ]
+    },
+    {
+      "caseNumber": 47,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 614,
+          "successes": 518
+        },
+        {
+          "active": 237,
+          "retained": 237,
+          "attempts": 527,
+          "successes": 454
+        },
+        {
+          "active": 212,
+          "retained": 210,
+          "attempts": 460,
+          "successes": 387
+        },
+        {
+          "active": 188,
+          "retained": 184,
+          "attempts": 459,
+          "successes": 398
+        },
+        {
+          "active": 167,
+          "retained": 165,
+          "attempts": 402,
+          "successes": 357
+        },
+        {
+          "active": 154,
+          "retained": 150,
+          "attempts": 321,
+          "successes": 275
+        }
+      ]
+    },
+    {
+      "caseNumber": 48,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 463,
+          "successes": 425
+        },
+        {
+          "active": 196,
+          "retained": 196,
+          "attempts": 365,
+          "successes": 347
+        },
+        {
+          "active": 164,
+          "retained": 152,
+          "attempts": 258,
+          "successes": 237
+        },
+        {
+          "active": 134,
+          "retained": 125,
+          "attempts": 277,
+          "successes": 259
+        },
+        {
+          "active": 134,
+          "retained": 107,
+          "attempts": 246,
+          "successes": 226
+        },
+        {
+          "active": 123,
+          "retained": 105,
+          "attempts": 285,
+          "successes": 257
+        }
+      ]
+    },
+    {
+      "caseNumber": 49,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 716,
+          "successes": 603
+        },
+        {
+          "active": 231,
+          "retained": 231,
+          "attempts": 746,
+          "successes": 626
+        },
+        {
+          "active": 204,
+          "retained": 201,
+          "attempts": 599,
+          "successes": 518
+        },
+        {
+          "active": 173,
+          "retained": 169,
+          "attempts": 544,
+          "successes": 464
+        },
+        {
+          "active": 157,
+          "retained": 155,
+          "attempts": 511,
+          "successes": 439
+        },
+        {
+          "active": 144,
+          "retained": 140,
+          "attempts": 459,
+          "successes": 392
+        }
+      ]
+    },
+    {
+      "caseNumber": 50,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 580,
+          "successes": 512
+        },
+        {
+          "active": 189,
+          "retained": 189,
+          "attempts": 347,
+          "successes": 302
+        },
+        {
+          "active": 151,
+          "retained": 147,
+          "attempts": 262,
+          "successes": 212
+        },
+        {
+          "active": 123,
+          "retained": 118,
+          "attempts": 219,
+          "successes": 190
+        },
+        {
+          "active": 97,
+          "retained": 94,
+          "attempts": 191,
+          "successes": 169
+        },
+        {
+          "active": 80,
+          "retained": 68,
+          "attempts": 134,
+          "successes": 118
+        }
+      ]
+    },
+    {
+      "caseNumber": 51,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 928,
+          "successes": 856
+        },
+        {
+          "active": 221,
+          "retained": 221,
+          "attempts": 699,
+          "successes": 648
+        },
+        {
+          "active": 198,
+          "retained": 192,
+          "attempts": 727,
+          "successes": 679
+        },
+        {
+          "active": 178,
+          "retained": 171,
+          "attempts": 650,
+          "successes": 588
+        },
+        {
+          "active": 166,
+          "retained": 148,
+          "attempts": 613,
+          "successes": 565
+        },
+        {
+          "active": 165,
+          "retained": 148,
+          "attempts": 647,
+          "successes": 608
+        }
+      ]
+    },
+    {
+      "caseNumber": 52,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 1008,
+          "successes": 962
+        },
+        {
+          "active": 197,
+          "retained": 197,
+          "attempts": 928,
+          "successes": 884
+        },
+        {
+          "active": 175,
+          "retained": 168,
+          "attempts": 723,
+          "successes": 695
+        },
+        {
+          "active": 166,
+          "retained": 155,
+          "attempts": 674,
+          "successes": 643
+        },
+        {
+          "active": 154,
+          "retained": 135,
+          "attempts": 626,
+          "successes": 599
+        },
+        {
+          "active": 133,
+          "retained": 124,
+          "attempts": 569,
+          "successes": 544
+        }
+      ]
+    },
+    {
+      "caseNumber": 53,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 510,
+          "successes": 484
+        },
+        {
+          "active": 192,
+          "retained": 192,
+          "attempts": 367,
+          "successes": 357
+        },
+        {
+          "active": 160,
+          "retained": 153,
+          "attempts": 331,
+          "successes": 314
+        },
+        {
+          "active": 130,
+          "retained": 125,
+          "attempts": 281,
+          "successes": 274
+        },
+        {
+          "active": 117,
+          "retained": 105,
+          "attempts": 259,
+          "successes": 239
+        },
+        {
+          "active": 100,
+          "retained": 90,
+          "attempts": 231,
+          "successes": 220
+        }
+      ]
+    },
+    {
+      "caseNumber": 54,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 517,
+          "successes": 487
+        },
+        {
+          "active": 185,
+          "retained": 185,
+          "attempts": 315,
+          "successes": 286
+        },
+        {
+          "active": 159,
+          "retained": 150,
+          "attempts": 391,
+          "successes": 367
+        },
+        {
+          "active": 132,
+          "retained": 123,
+          "attempts": 253,
+          "successes": 239
+        },
+        {
+          "active": 117,
+          "retained": 96,
+          "attempts": 216,
+          "successes": 205
+        },
+        {
+          "active": 107,
+          "retained": 91,
+          "attempts": 255,
+          "successes": 229
+        }
+      ]
+    },
+    {
+      "caseNumber": 55,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 738,
+          "successes": 649
+        },
+        {
+          "active": 209,
+          "retained": 209,
+          "attempts": 560,
+          "successes": 492
+        },
+        {
+          "active": 166,
+          "retained": 166,
+          "attempts": 437,
+          "successes": 380
+        },
+        {
+          "active": 148,
+          "retained": 143,
+          "attempts": 428,
+          "successes": 374
+        },
+        {
+          "active": 140,
+          "retained": 128,
+          "attempts": 443,
+          "successes": 392
+        },
+        {
+          "active": 123,
+          "retained": 116,
+          "attempts": 379,
+          "successes": 339
+        }
+      ]
+    },
+    {
+      "caseNumber": 56,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 804,
+          "successes": 712
+        },
+        {
+          "active": 215,
+          "retained": 215,
+          "attempts": 708,
+          "successes": 629
+        },
+        {
+          "active": 195,
+          "retained": 192,
+          "attempts": 596,
+          "successes": 517
+        },
+        {
+          "active": 178,
+          "retained": 175,
+          "attempts": 580,
+          "successes": 523
+        },
+        {
+          "active": 150,
+          "retained": 146,
+          "attempts": 486,
+          "successes": 430
+        },
+        {
+          "active": 133,
+          "retained": 125,
+          "attempts": 450,
+          "successes": 383
+        }
+      ]
+    },
+    {
+      "caseNumber": 57,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 519,
+          "successes": 505
+        },
+        {
+          "active": 195,
+          "retained": 195,
+          "attempts": 412,
+          "successes": 389
+        },
+        {
+          "active": 155,
+          "retained": 151,
+          "attempts": 328,
+          "successes": 313
+        },
+        {
+          "active": 129,
+          "retained": 116,
+          "attempts": 267,
+          "successes": 256
+        },
+        {
+          "active": 120,
+          "retained": 101,
+          "attempts": 273,
+          "successes": 258
+        },
+        {
+          "active": 108,
+          "retained": 92,
+          "attempts": 231,
+          "successes": 222
+        }
+      ]
+    },
+    {
+      "caseNumber": 58,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 787,
+          "successes": 675
+        },
+        {
+          "active": 191,
+          "retained": 191,
+          "attempts": 653,
+          "successes": 560
+        },
+        {
+          "active": 153,
+          "retained": 143,
+          "attempts": 487,
+          "successes": 405
+        },
+        {
+          "active": 133,
+          "retained": 128,
+          "attempts": 449,
+          "successes": 378
+        },
+        {
+          "active": 110,
+          "retained": 100,
+          "attempts": 347,
+          "successes": 293
+        },
+        {
+          "active": 103,
+          "retained": 92,
+          "attempts": 287,
+          "successes": 255
+        }
+      ]
+    },
+    {
+      "caseNumber": 59,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 751,
+          "successes": 669
+        },
+        {
+          "active": 234,
+          "retained": 234,
+          "attempts": 748,
+          "successes": 669
+        },
+        {
+          "active": 227,
+          "retained": 222,
+          "attempts": 621,
+          "successes": 553
+        },
+        {
+          "active": 222,
+          "retained": 215,
+          "attempts": 634,
+          "successes": 564
+        },
+        {
+          "active": 217,
+          "retained": 213,
+          "attempts": 653,
+          "successes": 590
+        },
+        {
+          "active": 211,
+          "retained": 205,
+          "attempts": 620,
+          "successes": 545
+        }
+      ]
+    },
+    {
+      "caseNumber": 60,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 1024,
+          "successes": 967
+        },
+        {
+          "active": 218,
+          "retained": 218,
+          "attempts": 840,
+          "successes": 785
+        },
+        {
+          "active": 195,
+          "retained": 195,
+          "attempts": 715,
+          "successes": 667
+        },
+        {
+          "active": 172,
+          "retained": 162,
+          "attempts": 663,
+          "successes": 631
+        },
+        {
+          "active": 155,
+          "retained": 147,
+          "attempts": 575,
+          "successes": 542
+        },
+        {
+          "active": 142,
+          "retained": 126,
+          "attempts": 481,
+          "successes": 454
+        }
+      ]
+    },
+    {
+      "caseNumber": 61,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 833,
+          "successes": 719
+        },
+        {
+          "active": 193,
+          "retained": 193,
+          "attempts": 801,
+          "successes": 687
+        },
+        {
+          "active": 158,
+          "retained": 152,
+          "attempts": 576,
+          "successes": 485
+        },
+        {
+          "active": 132,
+          "retained": 125,
+          "attempts": 454,
+          "successes": 388
+        },
+        {
+          "active": 112,
+          "retained": 96,
+          "attempts": 383,
+          "successes": 329
+        },
+        {
+          "active": 89,
+          "retained": 82,
+          "attempts": 340,
+          "successes": 292
+        }
+      ]
+    },
+    {
+      "caseNumber": 62,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 736,
+          "successes": 685
+        },
+        {
+          "active": 198,
+          "retained": 198,
+          "attempts": 703,
+          "successes": 650
+        },
+        {
+          "active": 169,
+          "retained": 163,
+          "attempts": 657,
+          "successes": 600
+        },
+        {
+          "active": 150,
+          "retained": 139,
+          "attempts": 539,
+          "successes": 491
+        },
+        {
+          "active": 133,
+          "retained": 113,
+          "attempts": 424,
+          "successes": 394
+        },
+        {
+          "active": 115,
+          "retained": 100,
+          "attempts": 400,
+          "successes": 354
+        }
+      ]
+    },
+    {
+      "caseNumber": 63,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 678,
+          "successes": 613
+        },
+        {
+          "active": 186,
+          "retained": 186,
+          "attempts": 444,
+          "successes": 400
+        },
+        {
+          "active": 150,
+          "retained": 142,
+          "attempts": 384,
+          "successes": 348
+        },
+        {
+          "active": 130,
+          "retained": 112,
+          "attempts": 371,
+          "successes": 331
+        },
+        {
+          "active": 108,
+          "retained": 93,
+          "attempts": 310,
+          "successes": 278
+        },
+        {
+          "active": 107,
+          "retained": 79,
+          "attempts": 291,
+          "successes": 250
+        }
+      ]
+    },
+    {
+      "caseNumber": 64,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 372,
+          "successes": 339
+        },
+        {
+          "active": 226,
+          "retained": 226,
+          "attempts": 482,
+          "successes": 424
+        },
+        {
+          "active": 195,
+          "retained": 195,
+          "attempts": 297,
+          "successes": 275
+        },
+        {
+          "active": 170,
+          "retained": 168,
+          "attempts": 352,
+          "successes": 318
+        },
+        {
+          "active": 160,
+          "retained": 151,
+          "attempts": 306,
+          "successes": 278
+        },
+        {
+          "active": 136,
+          "retained": 134,
+          "attempts": 230,
+          "successes": 212
+        }
+      ]
+    },
+    {
+      "caseNumber": 65,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 576,
+          "successes": 491
+        },
+        {
+          "active": 209,
+          "retained": 209,
+          "attempts": 442,
+          "successes": 398
+        },
+        {
+          "active": 188,
+          "retained": 176,
+          "attempts": 362,
+          "successes": 301
+        },
+        {
+          "active": 169,
+          "retained": 156,
+          "attempts": 344,
+          "successes": 299
+        },
+        {
+          "active": 148,
+          "retained": 135,
+          "attempts": 339,
+          "successes": 284
+        },
+        {
+          "active": 131,
+          "retained": 115,
+          "attempts": 289,
+          "successes": 263
+        }
+      ]
+    },
+    {
+      "caseNumber": 66,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 470,
+          "successes": 432
+        },
+        {
+          "active": 224,
+          "retained": 224,
+          "attempts": 559,
+          "successes": 525
+        },
+        {
+          "active": 203,
+          "retained": 202,
+          "attempts": 452,
+          "successes": 428
+        },
+        {
+          "active": 186,
+          "retained": 179,
+          "attempts": 399,
+          "successes": 375
+        },
+        {
+          "active": 189,
+          "retained": 171,
+          "attempts": 461,
+          "successes": 432
+        },
+        {
+          "active": 183,
+          "retained": 175,
+          "attempts": 444,
+          "successes": 415
+        }
+      ]
+    },
+    {
+      "caseNumber": 67,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 813,
+          "successes": 743
+        },
+        {
+          "active": 194,
+          "retained": 194,
+          "attempts": 736,
+          "successes": 681
+        },
+        {
+          "active": 170,
+          "retained": 164,
+          "attempts": 636,
+          "successes": 590
+        },
+        {
+          "active": 159,
+          "retained": 141,
+          "attempts": 564,
+          "successes": 530
+        },
+        {
+          "active": 140,
+          "retained": 126,
+          "attempts": 485,
+          "successes": 445
+        },
+        {
+          "active": 127,
+          "retained": 107,
+          "attempts": 522,
+          "successes": 476
+        }
+      ]
+    },
+    {
+      "caseNumber": 68,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 406,
+          "successes": 384
+        },
+        {
+          "active": 180,
+          "retained": 180,
+          "attempts": 256,
+          "successes": 241
+        },
+        {
+          "active": 157,
+          "retained": 154,
+          "attempts": 347,
+          "successes": 330
+        },
+        {
+          "active": 131,
+          "retained": 125,
+          "attempts": 226,
+          "successes": 214
+        },
+        {
+          "active": 112,
+          "retained": 108,
+          "attempts": 225,
+          "successes": 214
+        },
+        {
+          "active": 90,
+          "retained": 81,
+          "attempts": 147,
+          "successes": 140
+        }
+      ]
+    },
+    {
+      "caseNumber": 69,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 505,
+          "successes": 464
+        },
+        {
+          "active": 201,
+          "retained": 201,
+          "attempts": 416,
+          "successes": 388
+        },
+        {
+          "active": 182,
+          "retained": 178,
+          "attempts": 474,
+          "successes": 440
+        },
+        {
+          "active": 156,
+          "retained": 151,
+          "attempts": 358,
+          "successes": 324
+        },
+        {
+          "active": 143,
+          "retained": 140,
+          "attempts": 320,
+          "successes": 296
+        },
+        {
+          "active": 139,
+          "retained": 125,
+          "attempts": 278,
+          "successes": 266
+        }
+      ]
+    },
+    {
+      "caseNumber": 70,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 1011,
+          "successes": 889
+        },
+        {
+          "active": 208,
+          "retained": 208,
+          "attempts": 839,
+          "successes": 728
+        },
+        {
+          "active": 174,
+          "retained": 171,
+          "attempts": 717,
+          "successes": 638
+        },
+        {
+          "active": 136,
+          "retained": 133,
+          "attempts": 510,
+          "successes": 444
+        },
+        {
+          "active": 123,
+          "retained": 115,
+          "attempts": 475,
+          "successes": 418
+        },
+        {
+          "active": 114,
+          "retained": 100,
+          "attempts": 473,
+          "successes": 405
+        }
+      ]
+    },
+    {
+      "caseNumber": 71,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 827,
+          "successes": 688
+        },
+        {
+          "active": 218,
+          "retained": 218,
+          "attempts": 716,
+          "successes": 619
+        },
+        {
+          "active": 191,
+          "retained": 188,
+          "attempts": 695,
+          "successes": 603
+        },
+        {
+          "active": 170,
+          "retained": 168,
+          "attempts": 509,
+          "successes": 434
+        },
+        {
+          "active": 148,
+          "retained": 138,
+          "attempts": 487,
+          "successes": 401
+        },
+        {
+          "active": 124,
+          "retained": 123,
+          "attempts": 421,
+          "successes": 371
+        }
+      ]
+    },
+    {
+      "caseNumber": 72,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 684,
+          "successes": 622
+        },
+        {
+          "active": 211,
+          "retained": 211,
+          "attempts": 555,
+          "successes": 496
+        },
+        {
+          "active": 176,
+          "retained": 169,
+          "attempts": 526,
+          "successes": 476
+        },
+        {
+          "active": 155,
+          "retained": 140,
+          "attempts": 358,
+          "successes": 318
+        },
+        {
+          "active": 147,
+          "retained": 127,
+          "attempts": 401,
+          "successes": 367
+        },
+        {
+          "active": 135,
+          "retained": 123,
+          "attempts": 334,
+          "successes": 300
+        }
+      ]
+    },
+    {
+      "caseNumber": 73,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 829,
+          "successes": 715
+        },
+        {
+          "active": 229,
+          "retained": 229,
+          "attempts": 803,
+          "successes": 690
+        },
+        {
+          "active": 217,
+          "retained": 215,
+          "attempts": 718,
+          "successes": 622
+        },
+        {
+          "active": 195,
+          "retained": 193,
+          "attempts": 722,
+          "successes": 606
+        },
+        {
+          "active": 191,
+          "retained": 187,
+          "attempts": 709,
+          "successes": 586
+        },
+        {
+          "active": 179,
+          "retained": 175,
+          "attempts": 586,
+          "successes": 505
+        }
+      ]
+    },
+    {
+      "caseNumber": 74,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 847,
+          "successes": 787
+        },
+        {
+          "active": 177,
+          "retained": 177,
+          "attempts": 614,
+          "successes": 554
+        },
+        {
+          "active": 142,
+          "retained": 133,
+          "attempts": 480,
+          "successes": 446
+        },
+        {
+          "active": 127,
+          "retained": 110,
+          "attempts": 368,
+          "successes": 327
+        },
+        {
+          "active": 121,
+          "retained": 95,
+          "attempts": 375,
+          "successes": 341
+        },
+        {
+          "active": 111,
+          "retained": 87,
+          "attempts": 373,
+          "successes": 346
+        }
+      ]
+    },
+    {
+      "caseNumber": 75,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 959,
+          "successes": 821
+        },
+        {
+          "active": 196,
+          "retained": 196,
+          "attempts": 782,
+          "successes": 666
+        },
+        {
+          "active": 148,
+          "retained": 141,
+          "attempts": 570,
+          "successes": 482
+        },
+        {
+          "active": 116,
+          "retained": 102,
+          "attempts": 475,
+          "successes": 402
+        },
+        {
+          "active": 108,
+          "retained": 85,
+          "attempts": 405,
+          "successes": 339
+        },
+        {
+          "active": 97,
+          "retained": 87,
+          "attempts": 338,
+          "successes": 289
+        }
+      ]
+    },
+    {
+      "caseNumber": 76,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 842,
+          "successes": 750
+        },
+        {
+          "active": 230,
+          "retained": 230,
+          "attempts": 687,
+          "successes": 613
+        },
+        {
+          "active": 206,
+          "retained": 206,
+          "attempts": 663,
+          "successes": 597
+        },
+        {
+          "active": 198,
+          "retained": 192,
+          "attempts": 648,
+          "successes": 551
+        },
+        {
+          "active": 192,
+          "retained": 187,
+          "attempts": 657,
+          "successes": 584
+        },
+        {
+          "active": 181,
+          "retained": 177,
+          "attempts": 573,
+          "successes": 502
+        }
+      ]
+    },
+    {
+      "caseNumber": 77,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 738,
+          "successes": 667
+        },
+        {
+          "active": 189,
+          "retained": 189,
+          "attempts": 555,
+          "successes": 495
+        },
+        {
+          "active": 156,
+          "retained": 148,
+          "attempts": 434,
+          "successes": 385
+        },
+        {
+          "active": 143,
+          "retained": 129,
+          "attempts": 413,
+          "successes": 358
+        },
+        {
+          "active": 130,
+          "retained": 112,
+          "attempts": 401,
+          "successes": 347
+        },
+        {
+          "active": 118,
+          "retained": 103,
+          "attempts": 358,
+          "successes": 311
+        }
+      ]
+    },
+    {
+      "caseNumber": 78,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 462,
+          "successes": 414
+        },
+        {
+          "active": 199,
+          "retained": 199,
+          "attempts": 374,
+          "successes": 334
+        },
+        {
+          "active": 161,
+          "retained": 156,
+          "attempts": 267,
+          "successes": 227
+        },
+        {
+          "active": 158,
+          "retained": 140,
+          "attempts": 302,
+          "successes": 263
+        },
+        {
+          "active": 135,
+          "retained": 125,
+          "attempts": 274,
+          "successes": 249
+        },
+        {
+          "active": 136,
+          "retained": 114,
+          "attempts": 320,
+          "successes": 285
+        }
+      ]
+    },
+    {
+      "caseNumber": 79,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 525,
+          "successes": 483
+        },
+        {
+          "active": 210,
+          "retained": 210,
+          "attempts": 415,
+          "successes": 376
+        },
+        {
+          "active": 179,
+          "retained": 174,
+          "attempts": 336,
+          "successes": 307
+        },
+        {
+          "active": 161,
+          "retained": 149,
+          "attempts": 259,
+          "successes": 240
+        },
+        {
+          "active": 151,
+          "retained": 137,
+          "attempts": 282,
+          "successes": 264
+        },
+        {
+          "active": 118,
+          "retained": 105,
+          "attempts": 198,
+          "successes": 185
+        }
+      ]
+    },
+    {
+      "caseNumber": 80,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 774,
+          "successes": 662
+        },
+        {
+          "active": 243,
+          "retained": 243,
+          "attempts": 841,
+          "successes": 727
+        },
+        {
+          "active": 234,
+          "retained": 233,
+          "attempts": 825,
+          "successes": 718
+        },
+        {
+          "active": 219,
+          "retained": 213,
+          "attempts": 664,
+          "successes": 596
+        },
+        {
+          "active": 218,
+          "retained": 213,
+          "attempts": 636,
+          "successes": 558
+        },
+        {
+          "active": 214,
+          "retained": 209,
+          "attempts": 592,
+          "successes": 514
+        }
+      ]
+    },
+    {
+      "caseNumber": 81,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 627,
+          "successes": 594
+        },
+        {
+          "active": 238,
+          "retained": 238,
+          "attempts": 667,
+          "successes": 639
+        },
+        {
+          "active": 218,
+          "retained": 217,
+          "attempts": 498,
+          "successes": 477
+        },
+        {
+          "active": 212,
+          "retained": 203,
+          "attempts": 428,
+          "successes": 408
+        },
+        {
+          "active": 205,
+          "retained": 200,
+          "attempts": 512,
+          "successes": 484
+        },
+        {
+          "active": 193,
+          "retained": 188,
+          "attempts": 420,
+          "successes": 393
+        }
+      ]
+    },
+    {
+      "caseNumber": 82,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 659,
+          "successes": 585
+        },
+        {
+          "active": 220,
+          "retained": 220,
+          "attempts": 590,
+          "successes": 515
+        },
+        {
+          "active": 201,
+          "retained": 200,
+          "attempts": 536,
+          "successes": 460
+        },
+        {
+          "active": 188,
+          "retained": 183,
+          "attempts": 537,
+          "successes": 462
+        },
+        {
+          "active": 174,
+          "retained": 165,
+          "attempts": 441,
+          "successes": 384
+        },
+        {
+          "active": 162,
+          "retained": 158,
+          "attempts": 398,
+          "successes": 336
+        }
+      ]
+    },
+    {
+      "caseNumber": 83,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 770,
+          "successes": 693
+        },
+        {
+          "active": 217,
+          "retained": 217,
+          "attempts": 562,
+          "successes": 488
+        },
+        {
+          "active": 190,
+          "retained": 188,
+          "attempts": 482,
+          "successes": 412
+        },
+        {
+          "active": 181,
+          "retained": 175,
+          "attempts": 472,
+          "successes": 425
+        },
+        {
+          "active": 167,
+          "retained": 165,
+          "attempts": 411,
+          "successes": 363
+        },
+        {
+          "active": 159,
+          "retained": 151,
+          "attempts": 412,
+          "successes": 357
+        }
+      ]
+    },
+    {
+      "caseNumber": 84,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 1034,
+          "successes": 930
+        },
+        {
+          "active": 187,
+          "retained": 187,
+          "attempts": 705,
+          "successes": 630
+        },
+        {
+          "active": 152,
+          "retained": 148,
+          "attempts": 524,
+          "successes": 479
+        },
+        {
+          "active": 121,
+          "retained": 118,
+          "attempts": 500,
+          "successes": 456
+        },
+        {
+          "active": 98,
+          "retained": 92,
+          "attempts": 431,
+          "successes": 395
+        },
+        {
+          "active": 73,
+          "retained": 70,
+          "attempts": 287,
+          "successes": 252
+        }
+      ]
+    },
+    {
+      "caseNumber": 85,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 735,
+          "successes": 651
+        },
+        {
+          "active": 218,
+          "retained": 218,
+          "attempts": 774,
+          "successes": 695
+        },
+        {
+          "active": 196,
+          "retained": 188,
+          "attempts": 703,
+          "successes": 629
+        },
+        {
+          "active": 187,
+          "retained": 175,
+          "attempts": 615,
+          "successes": 538
+        },
+        {
+          "active": 168,
+          "retained": 160,
+          "attempts": 561,
+          "successes": 486
+        },
+        {
+          "active": 164,
+          "retained": 154,
+          "attempts": 504,
+          "successes": 436
+        }
+      ]
+    },
+    {
+      "caseNumber": 86,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 753,
+          "successes": 705
+        },
+        {
+          "active": 227,
+          "retained": 227,
+          "attempts": 680,
+          "successes": 625
+        },
+        {
+          "active": 208,
+          "retained": 205,
+          "attempts": 657,
+          "successes": 609
+        },
+        {
+          "active": 203,
+          "retained": 194,
+          "attempts": 608,
+          "successes": 567
+        },
+        {
+          "active": 188,
+          "retained": 180,
+          "attempts": 551,
+          "successes": 518
+        },
+        {
+          "active": 186,
+          "retained": 174,
+          "attempts": 552,
+          "successes": 522
+        }
+      ]
+    },
+    {
+      "caseNumber": 87,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 734,
+          "successes": 667
+        },
+        {
+          "active": 197,
+          "retained": 197,
+          "attempts": 599,
+          "successes": 564
+        },
+        {
+          "active": 165,
+          "retained": 162,
+          "attempts": 475,
+          "successes": 451
+        },
+        {
+          "active": 141,
+          "retained": 128,
+          "attempts": 401,
+          "successes": 375
+        },
+        {
+          "active": 125,
+          "retained": 118,
+          "attempts": 374,
+          "successes": 341
+        },
+        {
+          "active": 89,
+          "retained": 81,
+          "attempts": 259,
+          "successes": 245
+        }
+      ]
+    },
+    {
+      "caseNumber": 88,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 1007,
+          "successes": 890
+        },
+        {
+          "active": 233,
+          "retained": 233,
+          "attempts": 847,
+          "successes": 737
+        },
+        {
+          "active": 219,
+          "retained": 215,
+          "attempts": 870,
+          "successes": 786
+        },
+        {
+          "active": 208,
+          "retained": 205,
+          "attempts": 765,
+          "successes": 686
+        },
+        {
+          "active": 207,
+          "retained": 195,
+          "attempts": 824,
+          "successes": 726
+        },
+        {
+          "active": 194,
+          "retained": 188,
+          "attempts": 724,
+          "successes": 638
+        }
+      ]
+    },
+    {
+      "caseNumber": 89,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 497,
+          "successes": 421
+        },
+        {
+          "active": 240,
+          "retained": 240,
+          "attempts": 392,
+          "successes": 337
+        },
+        {
+          "active": 229,
+          "retained": 226,
+          "attempts": 441,
+          "successes": 370
+        },
+        {
+          "active": 219,
+          "retained": 217,
+          "attempts": 347,
+          "successes": 293
+        },
+        {
+          "active": 206,
+          "retained": 206,
+          "attempts": 461,
+          "successes": 389
+        },
+        {
+          "active": 198,
+          "retained": 196,
+          "attempts": 377,
+          "successes": 327
+        }
+      ]
+    },
+    {
+      "caseNumber": 90,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 826,
+          "successes": 789
+        },
+        {
+          "active": 205,
+          "retained": 205,
+          "attempts": 640,
+          "successes": 598
+        },
+        {
+          "active": 165,
+          "retained": 160,
+          "attempts": 563,
+          "successes": 538
+        },
+        {
+          "active": 154,
+          "retained": 136,
+          "attempts": 508,
+          "successes": 478
+        },
+        {
+          "active": 152,
+          "retained": 129,
+          "attempts": 505,
+          "successes": 478
+        },
+        {
+          "active": 138,
+          "retained": 127,
+          "attempts": 497,
+          "successes": 471
+        }
+      ]
+    },
+    {
+      "caseNumber": 91,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 555,
+          "successes": 484
+        },
+        {
+          "active": 199,
+          "retained": 199,
+          "attempts": 432,
+          "successes": 380
+        },
+        {
+          "active": 171,
+          "retained": 163,
+          "attempts": 426,
+          "successes": 389
+        },
+        {
+          "active": 150,
+          "retained": 133,
+          "attempts": 344,
+          "successes": 302
+        },
+        {
+          "active": 134,
+          "retained": 109,
+          "attempts": 298,
+          "successes": 275
+        },
+        {
+          "active": 147,
+          "retained": 114,
+          "attempts": 318,
+          "successes": 285
+        }
+      ]
+    },
+    {
+      "caseNumber": 92,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 914,
+          "successes": 872
+        },
+        {
+          "active": 198,
+          "retained": 198,
+          "attempts": 784,
+          "successes": 731
+        },
+        {
+          "active": 157,
+          "retained": 150,
+          "attempts": 571,
+          "successes": 554
+        },
+        {
+          "active": 136,
+          "retained": 123,
+          "attempts": 478,
+          "successes": 454
+        },
+        {
+          "active": 123,
+          "retained": 105,
+          "attempts": 461,
+          "successes": 429
+        },
+        {
+          "active": 95,
+          "retained": 82,
+          "attempts": 312,
+          "successes": 302
+        }
+      ]
+    },
+    {
+      "caseNumber": 93,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 949,
+          "successes": 856
+        },
+        {
+          "active": 209,
+          "retained": 209,
+          "attempts": 859,
+          "successes": 785
+        },
+        {
+          "active": 170,
+          "retained": 167,
+          "attempts": 614,
+          "successes": 555
+        },
+        {
+          "active": 154,
+          "retained": 145,
+          "attempts": 557,
+          "successes": 486
+        },
+        {
+          "active": 132,
+          "retained": 127,
+          "attempts": 430,
+          "successes": 392
+        },
+        {
+          "active": 121,
+          "retained": 108,
+          "attempts": 451,
+          "successes": 423
+        }
+      ]
+    },
+    {
+      "caseNumber": 94,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 499,
+          "successes": 441
+        },
+        {
+          "active": 226,
+          "retained": 226,
+          "attempts": 395,
+          "successes": 359
+        },
+        {
+          "active": 202,
+          "retained": 199,
+          "attempts": 351,
+          "successes": 312
+        },
+        {
+          "active": 186,
+          "retained": 181,
+          "attempts": 379,
+          "successes": 335
+        },
+        {
+          "active": 167,
+          "retained": 157,
+          "attempts": 326,
+          "successes": 285
+        },
+        {
+          "active": 156,
+          "retained": 147,
+          "attempts": 360,
+          "successes": 314
+        }
+      ]
+    },
+    {
+      "caseNumber": 95,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 453,
+          "successes": 393
+        },
+        {
+          "active": 210,
+          "retained": 210,
+          "attempts": 407,
+          "successes": 350
+        },
+        {
+          "active": 199,
+          "retained": 196,
+          "attempts": 447,
+          "successes": 400
+        },
+        {
+          "active": 178,
+          "retained": 174,
+          "attempts": 376,
+          "successes": 324
+        },
+        {
+          "active": 170,
+          "retained": 164,
+          "attempts": 359,
+          "successes": 315
+        },
+        {
+          "active": 152,
+          "retained": 146,
+          "attempts": 289,
+          "successes": 256
+        }
+      ]
+    },
+    {
+      "caseNumber": 96,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 698,
+          "successes": 622
+        },
+        {
+          "active": 190,
+          "retained": 190,
+          "attempts": 448,
+          "successes": 379
+        },
+        {
+          "active": 141,
+          "retained": 134,
+          "attempts": 395,
+          "successes": 350
+        },
+        {
+          "active": 118,
+          "retained": 107,
+          "attempts": 298,
+          "successes": 266
+        },
+        {
+          "active": 104,
+          "retained": 89,
+          "attempts": 230,
+          "successes": 201
+        },
+        {
+          "active": 92,
+          "retained": 73,
+          "attempts": 206,
+          "successes": 179
+        }
+      ]
+    },
+    {
+      "caseNumber": 97,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 856,
+          "successes": 795
+        },
+        {
+          "active": 175,
+          "retained": 175,
+          "attempts": 610,
+          "successes": 574
+        },
+        {
+          "active": 149,
+          "retained": 140,
+          "attempts": 547,
+          "successes": 503
+        },
+        {
+          "active": 131,
+          "retained": 116,
+          "attempts": 421,
+          "successes": 400
+        },
+        {
+          "active": 116,
+          "retained": 105,
+          "attempts": 414,
+          "successes": 385
+        },
+        {
+          "active": 103,
+          "retained": 87,
+          "attempts": 394,
+          "successes": 373
+        }
+      ]
+    },
+    {
+      "caseNumber": 98,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 1015,
+          "successes": 922
+        },
+        {
+          "active": 210,
+          "retained": 210,
+          "attempts": 942,
+          "successes": 871
+        },
+        {
+          "active": 177,
+          "retained": 171,
+          "attempts": 721,
+          "successes": 666
+        },
+        {
+          "active": 153,
+          "retained": 143,
+          "attempts": 645,
+          "successes": 616
+        },
+        {
+          "active": 143,
+          "retained": 124,
+          "attempts": 591,
+          "successes": 543
+        },
+        {
+          "active": 133,
+          "retained": 119,
+          "attempts": 553,
+          "successes": 501
+        }
+      ]
+    },
+    {
+      "caseNumber": 99,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 960,
+          "successes": 846
+        },
+        {
+          "active": 197,
+          "retained": 197,
+          "attempts": 738,
+          "successes": 654
+        },
+        {
+          "active": 158,
+          "retained": 148,
+          "attempts": 539,
+          "successes": 489
+        },
+        {
+          "active": 131,
+          "retained": 118,
+          "attempts": 497,
+          "successes": 438
+        },
+        {
+          "active": 107,
+          "retained": 91,
+          "attempts": 424,
+          "successes": 381
+        },
+        {
+          "active": 96,
+          "retained": 84,
+          "attempts": 357,
+          "successes": 313
+        }
+      ]
+    },
+    {
+      "caseNumber": 100,
+      "simulated": true,
+      "pooledAiAgents": 10,
+      "population": 250,
+      "weeks": [
+        {
+          "active": 250,
+          "retained": 0,
+          "attempts": 748,
+          "successes": 683
+        },
+        {
+          "active": 208,
+          "retained": 208,
+          "attempts": 651,
+          "successes": 593
+        },
+        {
+          "active": 185,
+          "retained": 177,
+          "attempts": 530,
+          "successes": 482
+        },
+        {
+          "active": 162,
+          "retained": 153,
+          "attempts": 498,
+          "successes": 460
+        },
+        {
+          "active": 159,
+          "retained": 136,
+          "attempts": 557,
+          "successes": 523
+        },
+        {
+          "active": 143,
+          "retained": 130,
+          "attempts": 428,
+          "successes": 402
+        }
+      ]
+    }
+  ]
+}
