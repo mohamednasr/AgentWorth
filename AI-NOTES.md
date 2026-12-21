@@ -26,6 +26,12 @@
 - ChatGPT configured Vite's local preview cache in the writable project folder; this does not change the uploaded `app/` folder.
 - ChatGPT ran the course check and a production build successfully, then started the local preview and received HTTP 200 from it.
 
+## GitHub Pages preparation (2026-12-21)
+
+- The student chose GitHub Pages for hosting the simulator.
+- ChatGPT added a deployment workflow, Vite build and preview commands, and publishing instructions in the README.
+- ChatGPT installed the locked dependencies in a clean directory, passed the course checker, and verified that the production site and its assets loaded in Chrome under `/AgentWorth/`.
+
 ## Decisions made by the student / project author
 - Identified the real-world question: how enterprise AI-agent adoption relates to ROI and when declining adoption should trigger retirement.
 - Chose the Maximum Likelihood Estimation (MLE) framing and the interactive React website format.

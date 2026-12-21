@@ -29,6 +29,20 @@ npm run check
 
 For Stanford, upload **only the contents of `app/`**: `App.tsx`, `App.css`, and `model.ts`.
 
+## Deploying to GitHub Pages
+
+1. In the repository's **Settings → Pages**, select **GitHub Actions** as the deployment source. [GitHub Pages setup guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+2. Commit and push the workflow and site changes to `main`. The **Deploy AgentWorth to GitHub Pages** workflow installs the locked dependencies, runs the course checker, and publishes `dist/`.
+3. Open the deployment URL shown in the **Actions** run. For this repository, the default URL is [mohamednasr.github.io/AgentWorth/](https://mohamednasr.github.io/AgentWorth/).
+
+To preview the production build locally, use Node.js 22.12 or newer on the 22.x line and run:
+
+```sh
+npm ci
+npm run build
+npm run preview
+```
+
 ## Definitions
 
 A weekly *active* user used this particular agent during that week. A weekly *retained* user was active in both this week and the preceding week. This requires user-level transitions in aggregate form; weekly active totals alone cannot determine the retention and reactivation probabilities. User inputs must refer to a stable eligible population, comparable intervals, and consistent definitions. Task successes should be measured against pre-agreed completion criteria.
